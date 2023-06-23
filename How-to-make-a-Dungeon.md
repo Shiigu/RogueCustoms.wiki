@@ -1,4 +1,4 @@
-# But how do I make a dungeon?
+# How to make a Dungeon?
 
 In this game, Dungeons take the form of `.json` files following a certain template. In this repository's root folder, you will find a `DungeonBasicTemplate.json` file that has all the basic elements to start building.
 
