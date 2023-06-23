@@ -10,7 +10,7 @@ Its fields are:
 - `AmountOfFloors`: The amount of floors in a dungeon. In a more practical way, the amount of stairs the player will have to cross before meeting the **THE END** screen.
 - `DefaultLocale`: If the Client contains a Locale that is not recognized by the dungeon, it will use the entries contained in the Locale whose `Language` matches this field.
 - `LocaleInfos`: Contains all the Localizable strings in the Dungeon. More information on how to compose them is present at [Locales][localeinfos].
-- `FloorInfos`: Contains all the Floor Types in the Dungeon. More information on how to compose them is present at [Floor Types](wiki/FloorInfos).
+- `FloorInfos`: Contains all the Floor Types in the Dungeon. More information on how to compose them is present at [Floor Types][floorinfos].
 - `FactionInfos`: Contains all the Factions in the Dungeon, and how they interact with eaach other. More information on how to compose them is present at [Factions][factioninfos].
 - `Characters`: Contains all the Characters in the Dungeon, including at least one `Player` and all the `NPC`s. More information on how to compose them is present at [Characters][characters].
 - `Items`: Contains all the Items in the Dungeon. More information on how to compose them is present at [Items][items].
