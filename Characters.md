@@ -6,11 +6,11 @@ Its fields are:
 - `Id`: The Character's Id.
 - `Name`: The Character's name. Can be the name of a Key in the `Locales` Key-Pair section.
 - `Description`: Currently unused in the Console Client. Can be the name of a Key in the `Locales` Key-Pair section.
-- `ConsoleRepresentation`: Indicates how it will be shown in the Console Client. Console Representation will be explained in a further section.
+- `ConsoleRepresentation`: Indicates how it will be shown in the Console Client. Console Representations are explained [Here][consolerepresentation].
 - `EntityType`: For a Character, it will either be `Player` or `NPC`. **There can only be one Character with the `Player` EntityType per Dungeon!**
 - `Faction`: The Id belonging to the Player's faction.
 - `StartsVisible`: If `false`, the Character will be invisible until an action involving them is performed.
-- `OnTurnStartActions`: Indicates a set of actions that can be autonomously performed at the start of a turn. Actions will be explained in a further section.
+- `OnTurnStartActions`: Indicates a set of actions that can be autonomously performed at the start of a turn, regardless of equipped items. Actions are explained [Here][actionsandeffects].
 - `BaseHP`: The initial HP stat. Must be an integer.
 - `BaseAttack`: The initial Attack stat. Must be an integer.
 - `BaseDefense`: The initial Defense stat. Must be an integer.
@@ -37,4 +37,5 @@ There are also two dynamically calculated stats in a Character:
 - `Damage`: Indicates the overall damage-dealing capabilities. It`s a combination of the Character's Attack, the current Weapon's Power, and any Attack boosts and nerfs that currently apply.
 - `Mitigation`: Indicates the overall damage-taking reduction capabilities. It`s a combination of the Character's Defemse, the current Armor's Power, and any Defense boosts and nerfs that currently apply.
 
+[consolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ConsoleRepresentation
 [actionsandeffects]: https://github.com/Shiigu/RogueCustoms/wiki/Actions-and-Effects
