@@ -58,7 +58,7 @@
 [alteredstatuses]: https://github.com/Shiigu/RogueCustoms/wiki/AlteredStatuses
 [consolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ConsoleRepresentation
 [actionsandeffects]: https://github.com/Shiigu/RogueCustoms/wiki/Actions-and-Effects
-[effects]: https://github.com/Shiigu/RogueCustoms/wiki/Effects
+[effects]: https://github.com/Shiigu/RogueCustoms/wiki/Effect
 [dealdamage]: https://github.com/Shiigu/RogueCustoms/wiki/DealDamage
 [replaceconsolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ReplaceConsoleRepresentation
 [equip]: https://github.com/Shiigu/RogueCustoms/wiki/Equip
