@@ -3,7 +3,7 @@
 The Effect represents the function itself. Once the Character or the NPC picks an Action, the list of Effects in the `Effect` field will be called.
 
 Its fields are:
-- `EffectName`: This is the name of the function that will be executed when the Effect is called. The current list of functions will be shown later.
+- `EffectName`: This is the name of the function that will be executed when the Effect is called. The current list of functions can be found on the sidebar.
 - `Params`: A set of arrays of `ParamName` and `Value` that the function needs to execute. `Value` can use fields from the `This`, `Source` and `Target` objects from the Action. It's case-insensitive. Mathematical formulas can be used in `Value`.
 - `Then`: The Effect that will be called regardless of the outcome of the current Effect.
 - `OnSuccess`: The Effect that will be called if the current Effect reports a success by returning `true` (e.g. if an attack hits).
