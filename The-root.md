@@ -9,4 +9,17 @@ Its fields are:
 - `EndingMessage`: After getting through the stairs of the dungeon's last floor, a **THE END** screen will show up with this field's contents. This is expected to be an entry in the `LocaleInfos` section, but it can be put separately (not recommended, though).
 - `AmountOfFloors`: The amount of floors in a dungeon. In a more practical way, the amount of stairs the player will have to cross before meeting the **THE END** screen.
 - `DefaultLocale`: If the Client contains a Locale that is not recognized by the dungeon, it will use the entries contained in the Locale whose `Language` matches this field.
-- `LocaleInfos`:
+- `LocaleInfos`: Contains all the Localizable strings in the Dungeon. More information on how to compose them is present at [Locales][localeinfos].
+- `FloorInfos`: Contains all the Floor Types in the Dungeon. More information on how to compose them is present at [Floor Types](wiki/FloorInfos).
+- `FactionInfos`: Contains all the Factions in the Dungeon, and how they interact with eaach other. More information on how to compose them is present at [Factions][factioninfos].
+- `Characters`: Contains all the Characters in the Dungeon, including at least one `Player` and all the `NPC`s. More information on how to compose them is present at [Characters][characters].
+- `Items`: Contains all the Items in the Dungeon. More information on how to compose them is present at [Items][items].
+- `Traps`: Contains all the Traps in the Dungeon. More information on how to compose them is present at [Traps][traps].
+- `AlteredStatuses`: Contains all the Altered Statuses in the Dungeon. More information on how to compose them is present at [Altered Statuses][alteredstatuses].
+
+[localeinfos]: https://github.com/Shiigu/RogueCustoms/wiki/LocaleInfos
+[factioninfos]: https://github.com/Shiigu/RogueCustoms/wiki/FactionInfos
+[characters]: https://github.com/Shiigu/RogueCustoms/wiki/Characters
+[items]: https://github.com/Shiigu/RogueCustoms/wiki/Items
+[traps]: https://github.com/Shiigu/RogueCustoms/wiki/Traps
+[alteredstatuses]: https://github.com/Shiigu/RogueCustoms/wiki/AlteredStatuses
