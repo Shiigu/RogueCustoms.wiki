@@ -3,14 +3,17 @@
 This contains all the Altered Statuses in the Dungeon - in more technical descriptions, anything that can affect a Character for a period of time.
 
 Its fields are:
-- `Id`: The Status's Id. Two instances of an Altered Status, for considerations of `CanStack` and `CanOverwrite`, will be considered to be the same if the have the same Id.
+- `Id`: The Status's Id. Two instances of an Altered Status, for considerations of `CanStack` and `CanOverwrite`, will be considered to be the same if they have the same Id.
 - `Name`: The Status's name. Can be the name of a Key in the `Locales` Key-Pair section.
 - `Description`: Indicates the Status's description in the Console Client's Player Info Screen. Can be used to explain what it does. Can be the name of a Key in the `Locales` Key-Pair section.
-- `ConsoleRepresentation`: Indicates how it will be shown in the Console Client. Console Representation will be explained in a further section.
+- `ConsoleRepresentation`: Indicates how it will be shown in the Console Client. Console Representations are explained [Here][consolerepresentation].
 - `EntityType`: For an Altered Status, it is always `AlteredStatus`.
 - `CanStack`: If `true`, it will be possible to have multiple copies of the same Altered Status on the same Character.
 - `CanOverwrite`: If `true` and `CanStack` is `false`, attempting to apply a new instance of the Altered Status will remove the old one before applying the new one.
 - `CleanseOnFloorChange`: If `true`, all instances of this Altered Status will be removed from the Player when they use the stairs.
 - `CleansedByCleanseActions`: If `true`, an action with a `Cleanse` effect will remove the status.
-- `OnTurnStartActions`: Indicates a set of actions that the Altered Status can autonomously perform, if applied on a Character, at the start of a turn. Actions will be explained in a further section.
-- `OnStatusApplyActions`: Indicates a set of actions that the Altered Status will autonomously perform the moment it's applied to a Character. Actions will be explained in a further section.
+- `OnTurnStartActions`: Indicates a set of actions that the Altered Status can autonomously perform, if applied on a Character, at the start of a turn. Actions are explained [Here][actionsandeffects].
+- `OnStatusApplyActions`: Indicates a set of actions that the Altered Status will autonomously perform the moment it's applied to a Character. Actions are explained [Here][actionsandeffects].
+
+[consolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ConsoleRepresentation
+[actionsandeffects]: https://github.com/Shiigu/RogueCustoms/wiki/Actions-and-Effects
