@@ -21,9 +21,9 @@ Its fields are:
 - `StartingWeapon`: Indicates the Id of the `Weapon` the Character starts with. Said Weapon must be defined in the Items section. **This MUST be set!**
 - `StartingArmor`: Indicates the Id of the `Armor` the Character starts with. Said Armor must be defined in the Items section. **This MUST be set!**
 - `CanGainExperience`: Indicates if the Character is a valid recipient of the `GainExperience` action.
-- `OnAttackActions`: Indicates a set of actions that can be performed when targeting, regardless of the owned items. Actions will be explained in a further section.
-- `OnAttackedActions`: Indicates a set of actions that can be autonomously performed when attacked, regardless of the owned items. Actions will be explained in a further section.
-- `OnDeathActions`: Indicates a set of actions that will be autonomously performed once the Character dies. Actions will be explained in a further section.
+- `OnAttackActions`: Indicates a set of actions that can be performed when targeting, regardless of the owned items. Actions are explained [Here][actionsandeffects].
+- `OnAttackedActions`: Indicates a set of actions that can be autonomously performed when attacked, regardless of the equipped  items. Actions are explained [Here][actionsandeffects].
+- `OnDeathActions`: Indicates a set of actions that will be autonomously performed once the Character dies, regardless of the equipped items. Actions are explained [Here][actionsandeffects].
 - `MaxLevel`: Indicates the level in which the Character can't gain any more experience.
 - `ExperiencePayoutFormula`: Indicates the mathematical formula to calculate how much experience this Character gives when it uses the `GainExperience` action. `Level` can be used as a variable in the formula.
 - `ExperienceToLevelUpFormula`: Indicates the mathematical formula to calculate how much experience this Character needs to level up. `Level` can be used as a variable in the formula.
@@ -36,3 +36,5 @@ Its fields are:
 There are also two dynamically calculated stats in a Character:
 - `Damage`: Indicates the overall damage-dealing capabilities. It`s a combination of the Character's Attack, the current Weapon's Power, and any Attack boosts and nerfs that currently apply.
 - `Mitigation`: Indicates the overall damage-taking reduction capabilities. It`s a combination of the Character's Defemse, the current Armor's Power, and any Defense boosts and nerfs that currently apply.
+
+[actionsandeffects]: https://github.com/Shiigu/RogueCustoms/wiki/Actions-and-Effects
