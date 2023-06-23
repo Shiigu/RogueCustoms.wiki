@@ -11,7 +11,6 @@ Its fields are:
 
 You can chain as many Effects as you want thanks to the `Then`, `OnSuccess` and `OnFailure` fields. If you want the chain to end in either of them, set the value to `null`.
 
-**NOTE:** `OnSuccess` and `OnFailure` must be together. You can't have one without the other.
 **NOTE:** If there's both a `Then` and an `OnSuccess`/`OnFailure` in the same Effect, the latter will be ignored, and `Then` will be called instead.
 
 The dynamic parameters that can be used for an Effect are as follows:
