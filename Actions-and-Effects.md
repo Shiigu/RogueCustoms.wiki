@@ -1,0 +1,23 @@
+# Actions and Effects
+
+Most of the Dungeon's programmability comes from an object called an Action. Every Floor, Character, Item, Trap or Altered Status has a set of Actions that can be performed on certain circumnstances.
+
+When an Action is performed, it always has the following parameters:
+- `This`: Indicates the object the action is programmed to.
+- `Source`: Indicates the object that called the action.
+- `Target`: Indicates the object the action is directed to.
+
+For example, if `Player` uses an item called `Scroll of Destruction` on an `Enemy`, the `OnAttackAction` will have the following parameters:
+- `This`: Scroll of Destruction
+- `Source`: Player
+- `Target`: Enemy
+
+Regardless of the name of the Action field, it has the following fields:
+- `Name`: If it's part of an `OnAttackActions`, it is used to display the Action's name in the Console Client's Action screen. Used internally otherwise.
+- `TargetTypes`: Indicates who can be targeted by the action. Currently supports `self` (the Character that calls the action), `Ally`, `Neutral` or `Enemy` (self-explanatory). It's an array, so it can target multiple types of Characters.
+- `MinimumRange`: Indicates the minimum distance between the Action's `Source` and the `Target`. As a reference, Melee Range indicates a Range of 1.
+- `MaximumRange`: Indicates the maximum distance between the Action's `Source` and the `Target`. As a reference, Melee Range indicates a Range of 1. Both `MinimumRange` and `MaximumRange` can be the same (indicating the Action can only be performed at only one distance), but `MaximumRange` cannot be lower than `MinimumRange`.
+- `StartingCooldown`: When the Character/Item/Trap/Status is Generated, the Action will have an initial cooldown and cannot be used as soon as possible.
+- `CooldownBetweenUses`: Minimum amount of turns between each time the Action is performed. If 0 or 1, the Action effectively has no cooldown whatsoever.
+- `MaximumUses`: The maximum amount of uses until the Action becomes permanently unusable. If 0, the Action can be used as many times as possible.
+- `Effect`:
