@@ -20,4 +20,6 @@ Regardless of the name of the Action field, it has the following fields:
 - `StartingCooldown`: When the Character/Item/Trap/Status is Generated, the Action will have an initial cooldown and cannot be used as soon as possible.
 - `CooldownBetweenUses`: Minimum amount of turns between each time the Action is performed. If 0 or 1, the Action effectively has no cooldown whatsoever.
 - `MaximumUses`: The maximum amount of uses until the Action becomes permanently unusable. If 0, the Action can be used as many times as possible.
-- `Effect`:
+- `Effect`: Represents the first function that will be called when the Action is executed. Effects are explained [Here][effects].
+
+[effects]: https://github.com/Shiigu/RogueCustoms/wiki/Effect
