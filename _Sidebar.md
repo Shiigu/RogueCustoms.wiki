@@ -21,6 +21,7 @@
     * Available Functions for Effects
       * Meant for Attacks
         * [DealDamage][dealdamage]
+        * [StealItem][stealitem]
       * Meant for Characters
         * [ReplaceConsoleRepresentation][replaceconsolerepresentation]
       * Meant for Items
@@ -38,6 +39,7 @@
         * [CleanseAllAlteredStatuses][cleanseallalteredstatuses]
         * [CleanseStatAlterations][cleansestatalterations]
         * [ForceSkipTurn][forceskipturn]
+        * [Teleport][teleport]
         * [GenerateStairs][generatestairs]
 * [Glossary of terms][glossary]
 
@@ -60,6 +62,7 @@
 [actionsandeffects]: https://github.com/Shiigu/RogueCustoms/wiki/Actions-and-Effects
 [effects]: https://github.com/Shiigu/RogueCustoms/wiki/Effect
 [dealdamage]: https://github.com/Shiigu/RogueCustoms/wiki/DealDamage
+[stealitem]: https://github.com/Shiigu/RogueCustoms/wiki/StealItem
 [replaceconsolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ReplaceConsoleRepresentation
 [equip]: https://github.com/Shiigu/RogueCustoms/wiki/Equip
 [remove]: https://github.com/Shiigu/RogueCustoms/wiki/Remove
@@ -74,5 +77,6 @@
 [cleanseallalteredstatuses]: https://github.com/Shiigu/RogueCustoms/wiki/CleanseAllAlteredStatuses
 [cleansestatalterations]: https://github.com/Shiigu/RogueCustoms/wiki/CleanseStatAlterations
 [forceskipturn]: https://github.com/Shiigu/RogueCustoms/wiki/ForceSkipTurn
+[teleport]: https://github.com/Shiigu/RogueCustoms/wiki/Teleport
 [generatestairs]: https://github.com/Shiigu/RogueCustoms/wiki/GenerateStairs
 [glossary]: https://github.com/Shiigu/RogueCustoms/wiki/Glossary
