@@ -7,7 +7,8 @@ Will print some text into the Message Log.
 **Required Parameters**:
 - `Text`: The text to print into the Message Log. Can be the name of a Key in the `Locales` Key-Pair section.
 
-**Optional Parameters**: None
+**Optional Parameters**:
+- `Color`: The color in which the text will show up in the MessageLog. It is written in `Red,Green,Blue,Alpha` structure.
 
 **Result**:
 
