@@ -2,12 +2,14 @@
 
 This contains all the characters in the Dungeon - in more technical descriptions, anyone that can die.
 
+The list of Characters is split into two: PlayerClasses (which must only include the Classes the Player can become, and must have at least one), and NPCs (which represents everyone else).
+
 Its fields are:
 - `Id`: The Character's Id.
-- `Name`: The Character's name. Can be the name of a Key in the `Locales` Key-Pair section.
+- `Name`: The Character's name. Can be the name of a Key in the `Locales` Key-Pair section. If `RequiresNamePrompt` is `true`, this will show up as a default name in the Select Name's Console Client window.
 - `Description`: Currently unused in the Console Client. Can be the name of a Key in the `Locales` Key-Pair section.
 - `ConsoleRepresentation`: Indicates how it will be shown in the Console Client. Console Representations are explained [Here][consolerepresentation].
-- `EntityType`: For a Character, it will either be `Player` or `NPC`. **There can only be one Character with the `Player` EntityType per Dungeon!**
+- `RequiresNamePrompt`: **Only applies to PlayerClass**. If `true`, the Console Client will request to enter a name for the Player Character.
 - `Faction`: The Id belonging to the Player's faction.
 - `StartsVisible`: If `false`, the Character will be invisible until an action involving them is performed.
 - `OnTurnStartActions`: Indicates a set of actions that can be autonomously performed at the start of a turn, regardless of equipped items. Actions are explained [Here][actionsandeffects].
@@ -17,9 +19,12 @@ Its fields are:
 - `BaseMovement`: The initial Movement stat, indicating how many tiles the Character can move per turn. Must be an integer.
 - `BaseHPRegeneration`: The initial HP Regeneration stat.
 - `BaseSightRange`: Indicates the Character's FOV. Can be `FullMap` (indicating they know the entire map from the start), `FullRoom` (indicating they can see the whole room they are in, or only the nearby tiles if in a Hallway) or an integer indicating how far they can see (this is lower in a Hallway). For Players, it also indicates how much of a map is shown in screen.
+- `KnowsAllCharacterPositions`: **Only applies for NPCs**. If `true`, the NPC will be aware of all the Characters that are present in the Floor, allowing it to chase those Characters, even if it hasn't seen them yet. It makes absolutely no difference if `BaseSightRange` is `FullMap`, of course.
 - `InventorySize`: Indicates how many items the Character can carry (not counting equipped ones).
+- `AIOddsToUseActionsOnSelf`: **Only applies for NPCs**. Indicates the odds in which each NPC can use an Action that targets themselves instead of an Action that targets a valid target they can see. An NPC cannot try to perform the same Action on themselves in consecutive turns.
 - `StartingWeapon`: Indicates the Id of the `Weapon` the Character starts with. Said Weapon must be defined in the Items section. **This MUST be set!**
 - `StartingArmor`: Indicates the Id of the `Armor` the Character starts with. Said Armor must be defined in the Items section. **This MUST be set!**
+- `StartingInventory`: Indicates the Ids of all the Items (either Consumables or Equippable) the Character starts with. Can be empty, and cannot be larger than `InventorySize`. To have more than one of each Item, you have to include them more than once.
 - `CanGainExperience`: Indicates if the Character is a valid recipient of the `GainExperience` action.
 - `OnAttackActions`: Indicates a set of actions that can be performed when targeting, regardless of the owned items. Actions are explained [Here][actionsandeffects].
 - `OnAttackedActions`: Indicates a set of actions that can be autonomously performed when attacked, regardless of the equipped  items. Actions are explained [Here][actionsandeffects].
