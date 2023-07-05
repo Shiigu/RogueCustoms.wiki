@@ -7,7 +7,6 @@ Its fields are:
 - `Name`: The Status's name. Can be the name of a Key in the `Locales` Key-Pair section.
 - `Description`: Indicates the Status's description in the Console Client's Player Info Screen. Can be used to explain what it does. Can be the name of a Key in the `Locales` Key-Pair section.
 - `ConsoleRepresentation`: Indicates how it will be shown in the Console Client. Console Representations are explained [Here][consolerepresentation].
-- `EntityType`: For an Altered Status, it is always `AlteredStatus`.
 - `CanStack`: If `true`, it will be possible to have multiple copies of the same Altered Status on the same Character.
 - `CanOverwrite`: If `true` and `CanStack` is `false`, attempting to apply a new instance of the Altered Status will remove the old one before applying the new one.
 - `CleanseOnFloorChange`: If `true`, all instances of this Altered Status will be removed from the Player when they use the stairs.
