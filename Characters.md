@@ -9,7 +9,7 @@ Its fields are:
 - `Name`: The Character's name. Can be the name of a Key in the `Locales` Key-Pair section. If `RequiresNamePrompt` is `true`, this will show up as a default name in the Select Name's Console Client window.
 - `Description`: Currently unused in the Console Client. Can be the name of a Key in the `Locales` Key-Pair section.
 - `ConsoleRepresentation`: Indicates how it will be shown in the Console Client. Console Representations are explained [Here][consolerepresentation].
-- `RequiresNamePrompt`: **Only applies to PlayerClass**. If `true`, the Console Client will request to enter a name for the Player Character.
+- `RequiresNamePrompt`: **Only applies to PlayerClass**. If `true`, the Console Client will request to enter a name for the Player Character if this Class is picked.
 - `Faction`: The Id belonging to the Player's faction.
 - `StartsVisible`: If `false`, the Character will be invisible until an action involving them is performed.
 - `OnTurnStartActions`: Indicates a set of actions that can be autonomously performed at the start of a turn, regardless of equipped items. Actions are explained [Here][actionsandeffects].
