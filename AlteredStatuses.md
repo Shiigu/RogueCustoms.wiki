@@ -11,8 +11,8 @@ Its fields are:
 - `CanOverwrite`: If `true` and `CanStack` is `false`, attempting to apply a new instance of the Altered Status will remove the old one before applying the new one.
 - `CleanseOnFloorChange`: If `true`, all instances of this Altered Status will be removed from the Player when they use the stairs.
 - `CleansedByCleanseActions`: If `true`, an action with a `Cleanse` effect will remove the status.
-- `OnTurnStartActions`: Indicates a set of actions that the Altered Status can autonomously perform, if applied on a Character, at the start of a turn. Actions are explained [Here][actionsandeffects].
-- `OnStatusApplyActions`: Indicates a set of actions that the Altered Status will autonomously perform the moment it's applied to a Character. Actions are explained [Here][actionsandeffects].
+- `OnTurnStartActions`: Indicates a set of actions that the Altered Status can autonomously perform, if applied on a Character, at the start of a turn. Actions are explained [Here][actionsandeffects]. Please note that these Actions are NOT executed in the very moment the status is Applied. For example, if you want an Altered Status that calls `ForceSkipTurn` on a Character to stop them from doing anything, not including a `ForceSkipTurn` will let them act in the turn the Altered Status is applied (but not in the following ones).
+- `OnStatusApplyActions`: Indicates a set of actions that the Altered Status will automatically perform the moment it's applied to a Character. Actions are explained [Here][actionsandeffects].
 
 [consolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ConsoleRepresentation
 [actionsandeffects]: https://github.com/Shiigu/RogueCustoms/wiki/Actions-and-Effects
