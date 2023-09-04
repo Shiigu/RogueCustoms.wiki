@@ -20,7 +20,7 @@ Its fields are:
 - `MaxTrapsInFloor`: Indicates the maximum amount of traps that the Floor will generate when it's created. Both `MinTrapsInFloor` and `MaxTrapsInFloor` can be the same (meaning the Floor will always have the same amount of traps at start), but `MaxTrapsInFloor` cannot be lower than `MinTrapsInFloor`.
 - `MaxConnectionsBetweenRooms`: Indicates the maximum amount of hallways the Floor can have between the two same rooms. **Unless you are using the `OneBigRoom` generation algorithm, this must be 1 or higher.**
 - `OddsForExtraConnections`: Indicates the odds (1 to 100) in which the game will try to generate an extra hallway between two rooms. Does nothing if `MaxConnectionsBetweenRooms` is lower than 2.
-- `RoomFusionOdds`: Indicates the odds (1 to 100) in which the game will try to fuse two rooms. Does nothing if the generation algorithm prevents generating more than one non-Dummy room.
+- `RoomFusionOdds`: Indicates the odds (1 to 100) in which the game will try to fuse two rooms. Does nothing if the generation algorithm prevents generating more than one non-Dummy room. A given Room can't be fused more than once, and Rooms can't be fused if there are no more than two non-Dummy Rooms.
 - `PossibleGeneratorAlgorithms`: The list of Floor Generation Algorithms that can be used to generate the current floor. More information on how to compose them is present at [PossibleGeneratorAlgorithms][possiblegeneratoralgorithms].
 - `OnFloorStartActions`: Indicates a set of actions that will be performed when the Floor is generated. Actions are explained [Here][actionsandeffects].
 
