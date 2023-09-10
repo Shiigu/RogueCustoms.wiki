@@ -7,7 +7,7 @@
 **Required Parameters**:
 - `Attack`: A formula of the Attack Power used to deal damage. It's an integer (non-integer values will be truncated).
 - `Defense`: A formula for the Power used to reduce the damage dealt. It's an integer (non-integer values will be truncated).
-- `Attacker`: Who will be dealing damage. Must be a Character. Generally will be the same object as in `Source`.
+- `Attacker`: Who will be dealing damage. Generally will be the same object as in `Source`.
 - `Target`: Who is going to take damage. Must be a Character. Generally will be the same object as in `Target`.
 - `Accuracy`: The odds (1 to 100) for the attack to hit. If 100 or higher, it will always hit.
 
