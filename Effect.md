@@ -21,7 +21,7 @@ The dynamic parameters that can be used for an Effect are as follows:
         - `{[CHARACTER].Armor}`: Returns the Character's Armor.
         - `{[CHARACTER].HP}`: Returns the Character's HP.
         - `{[CHARACTER].MaxHP}`: Returns the Character's Max HP.
-        - `{[CHARACTER].Attack}`: Returns the Character's Atack.
+        - `{[CHARACTER].Attack}`: Returns the Character's Attack.
         - `{[CHARACTER].Damage}`: Returns the Character's Damage.
         - `{[CHARACTER].Defense}`: Returns the Character's Defense.
         - `{[CHARACTER].Mitigation}`: Returns the Character's Mitigation.
