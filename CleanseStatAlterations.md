@@ -6,6 +6,7 @@
 
 **Required Parameters**:
 - `Chance`: The odds (1 to 100) for the Stat Alterations to be removed. If 100 or higher, they will always be removed.
+- `Target`: Who is going to get the Stat Alterations removed. Normally the same object as in `Target`.
 
 **Optional Parameters**: None
 
