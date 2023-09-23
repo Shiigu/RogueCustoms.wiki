@@ -15,3 +15,5 @@
 **Throws an error if `This` is not a `Weapon` or `Armor`, or if `Target` is not a Character.**
 
 Always returns `true` (Success).
+
+**NOTE:** Equip is not available to add on the Dungeon Editor as it's expected to only be used by equippable items.
