@@ -12,7 +12,7 @@ Its fields are:
 - `RequiresNamePrompt`: **Only applies to PlayerClass**. If `true`, the Console Client will request to enter a name for the Player Character if this Class is picked.
 - `Faction`: The Id belonging to the Player's faction.
 - `StartsVisible`: If `false`, the Character will be invisible until an action involving them is performed.
-- `OnTurnStartActions`: Indicates a set of actions that can be autonomously performed at the start of a turn, regardless of equipped items. Actions are explained [Here][actionsandeffects].
+- `OnTurnStartActions`: Indicates a set of actions that can be autonomously performed at the start of a turn, regardless of equipped items. Actions are explained [Here][actionsandeffects]. The Dungeon Editor only allows adding and editing only one of these Actions for each Character.
 - `BaseHP`: The initial HP stat. Must be an integer.
 - `BaseAttack`: The initial Attack stat. Must be an integer.
 - `BaseDefense`: The initial Defense stat. Must be an integer.
@@ -27,8 +27,8 @@ Its fields are:
 - `StartingInventory`: Indicates the Ids of all the Items (either Consumables or Equippable) the Character starts with. Can be empty, and cannot be larger than `InventorySize`. To have more than one of each Item, you have to include them more than once.
 - `CanGainExperience`: Indicates if the Character is a valid recipient of the `GainExperience` action.
 - `OnAttackActions`: Indicates a set of actions that can be performed when targeting, regardless of the owned items. Actions are explained [Here][actionsandeffects].
-- `OnAttackedActions`: Indicates a set of actions that can be autonomously performed when attacked, regardless of the equipped  items. Actions are explained [Here][actionsandeffects].
-- `OnDeathActions`: Indicates a set of actions that will be autonomously performed once the Character dies, regardless of the equipped items. Actions are explained [Here][actionsandeffects].
+- `OnAttackedActions`: Indicates a set of actions that can be autonomously performed when attacked, regardless of the equipped  items. Actions are explained [Here][actionsandeffects]. The Dungeon Editor only allows adding and editing only one of these Actions for each Character.
+- `OnDeathActions`: Indicates a set of actions that will be autonomously performed once the Character dies, regardless of the equipped items. Actions are explained [Here][actionsandeffects]. The Dungeon Editor only allows adding and editing only one of these Actions for each Character.
 - `MaxLevel`: Indicates the level in which the Character can't gain any more experience.
 - `ExperiencePayoutFormula`: Indicates the mathematical formula to calculate how much experience this Character gives when it uses the `GainExperience` action. `Level` can be used as a variable in the formula.
 - `ExperienceToLevelUpFormula`: Indicates the mathematical formula to calculate how much experience this Character needs to level up. `Level` can be used as a variable in the formula.
