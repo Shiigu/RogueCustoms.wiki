@@ -18,6 +18,7 @@
     * [Console Representation][consolerepresentation]
   * [Actions and Effects][actionsandeffects]
     * [Effects][effects]
+    * [Effect Parameters][effectparameters]
     * Available Functions for Effects
       * Meant for Attacks
         * [DealDamage][dealdamage]
@@ -61,6 +62,7 @@
 [consolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ConsoleRepresentation
 [actionsandeffects]: https://github.com/Shiigu/RogueCustoms/wiki/Actions-and-Effects
 [effects]: https://github.com/Shiigu/RogueCustoms/wiki/Effect
+[effectparameters]: https://github.com/Shiigu/RogueCustoms/wiki/Effect-Parameters
 [dealdamage]: https://github.com/Shiigu/RogueCustoms/wiki/DealDamage
 [stealitem]: https://github.com/Shiigu/RogueCustoms/wiki/StealItem
 [replaceconsolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ReplaceConsoleRepresentation
