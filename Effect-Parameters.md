@@ -16,7 +16,7 @@ It can have three values:
  - `Source`: It represents the object that is calling the Effect.
  - `Target`: It represents the object the Effect is being called towards.
 
-For example, if `Player` uses an item called `Scroll of Destruction` on an `Enemy`, the Effect will have the following parameters:
+For example, if `Player` uses an item called `Scroll of Destruction` on an `Enemy`, the Effect will have the following entities:
 - `This`: Scroll of Destruction
 - `Source`: Player
 - `Target`: Enemy
