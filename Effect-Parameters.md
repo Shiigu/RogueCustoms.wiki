@@ -2,7 +2,7 @@ Each function (here called `Effect`) has a group of parameters of various types.
 
 Depending on their importance to the effect, parameters can be:
  - Required: These are marked with an `*` in the Dungeon Editor. The Effect cannot work without a value on them.
- - Part of a required group: These are marked with an `^` in the Dungeon Editor. Individually, these parameters are optional, but at least ONE of the parameters marked with an `A` needs a value for the Effect to work.
+ - Part of a required group: These are marked with an `^` in the Dungeon Editor. Individually, these parameters are optional, but at least ONE of the parameters marked with an `^` needs a value for the Effect to work.
  - Optional: These don't have any markings in the Dungeon Editor. The Effect can work even if they don't have a value.
 
 # Parameter Types
