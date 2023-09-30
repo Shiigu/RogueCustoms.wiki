@@ -33,6 +33,10 @@ There are two possible formulas:
 
 For either case, formulas can include dynamic parameters, which are obtained directly from the objects involved in the current Effect Call:
 - `{this.[FIELD]}`, `{source.[FIELD]}` and `{target.[FIELD]}` can return fields from any of the objects the Action is tied to:
+    - For any Entity:
+        - `{[ENTITY].Id}`: Returns the Entity's unique internal Id. Every individual entity has a different Id, so this should be reserved to use for Flags whose value is unique to every individual Entity, even compared to others of the same Class.
+        - `{[ENTITY].ClassId}`: Returns the Entity's Class Id. Useful for Actions that can only be used or cannot be used against certain enemies (for example, an otherwise-powerful item not being usable against a boss).
+        - `{[ENTITY].Name}`: Returns the Entity's Name. Works exactly the same as using `{[ENTITY]}`.
     - For Characters:
         - `{[CHARACTER].Weapon}`: Returns the Character's Weapon.
         - `{[CHARACTER].Armor}`: Returns the Character's Armor.
@@ -51,6 +55,12 @@ For either case, formulas can include dynamic parameters, which are obtained dir
     - For Altered Statuses:
         - `{[ALTERED STATUS].TurnLength}`: Returns how many turns the Altered Status lasts.
         - `{[ALTERED STATUS].Power}`: Returns the Altered Status's Power.
+- Flags are accessed with the expression `[FlagName]`. FlagName can include any of the prior elements, so something like `[Trait{this.Id}]` will give you a Flag that is different for every single Entity (e.g. `[Trait1]`, `[Trait3]`...). It's important to have previously Created the Flag with the Create or Update Flag function first, or it will throw an error.
+- Expression Subfunctions can be included in the Formula, Boolean Expression, Text or Key fields. These are:
+    - `rng(X,Y)`: Will be converted into an integer number between `X` and `Y`. Will throw an error if `X` is greater than `Y`.
+    - `HasStatus(ENTITY, StatusName)`: Returns `true` if the Entity is afflicted with `StatusName`. Returns `false` otherwise.
+    - `DoesNotHaveStatus(ENTITY, StatusName)`: Returns `true` if the Entity is NOT afflicted with `StatusName`. Returns `false` otherwise.
+    - `FlagExists(FlagName)`: Returns `true` if the current Floor has a Flag whose Key is `FlagName`. Returns `false` otherwise.
 
 For example, assuming a Character `Source` has an `Attack` stat of 3, an expression of `({source.Attack} * 2)d6` will be converted into `6d6`.
 
@@ -72,7 +82,7 @@ It represents a color in the `Red,Green,Blue,Alpha` format. It shows up as a com
 
 ## Text
 
-It represents a simple string. It shows up as a TextBox in the Dungeon Editor.
+It represents a simple string. It shows up as a TextBox in the Dungeon Editor. It can make use of any of the parameters explained in the Formula section.
 
 There are four special values a Text parameter can have:
  - The name of a Locale: If the entirety of the Text field matches with the Key of a Locale, the game will automatically replace the parameter value with the Value of said Locale. Said Locale can also make use of any of the following parameters.
@@ -89,6 +99,16 @@ It shows up as a ComboBox in the Dungeon Editor, and contains a list with the Id
 It represents any number, but it's generally used to represent the duration of an effect in terms of Turns. It shows up as a NumericUpDown in the Dungeon Editor.
 
 When it represents durations, a negative value means the effect will not wear out on its own. A value of 0 would make the effect disappear as soon as it shows up.
+
+## Boolean Expression
+
+It works just like a Formula and can accept the same types of parameters, but expects an expression that will return either `true` or `false`. It shows up as a TextBox in the Dungeon Editor.
+
+Rogue Customs uses the MathEval library to evaluate boolean expressions. You can find more information [here][MathEval].
+
+## Key
+
+Exclusive to the Create or Update Flag function. It looks and works like the Text field, but values that look like LocaleEntry keys won't be localized, and kept as-is.
 
 [D20Tek]: https://dev.azure.com/d20Tek/Libraries/_git/dicenotation?path=/docs/DiceNotationExamples.md&_a=preview
 [MathEval]: https://matheval.org/math-expression-eval-for-c-sharp/#op-constants-funcs
