@@ -83,6 +83,6 @@
 [forceskipturn]: https://github.com/Shiigu/RogueCustoms/wiki/ForceSkipTurn
 [teleport]: https://github.com/Shiigu/RogueCustoms/wiki/Teleport
 [generatestairs]: https://github.com/Shiigu/RogueCustoms/wiki/GenerateStairs
-[checkcondition]: https://github.com/Shiigu/RogueCustoms/wiki/Check-Condition
+[checkcondition]: https://github.com/Shiigu/RogueCustoms/wiki/CheckCondition
 [setflag]: https://github.com/Shiigu/RogueCustoms/wiki/SetFlag
 [glossary]: https://github.com/Shiigu/RogueCustoms/wiki/Glossary
