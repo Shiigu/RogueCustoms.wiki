@@ -55,7 +55,7 @@ For either case, formulas can include dynamic parameters, which are obtained dir
     - For Altered Statuses:
         - `{[ALTERED STATUS].TurnLength}`: Returns how many turns the Altered Status lasts.
         - `{[ALTERED STATUS].Power}`: Returns the Altered Status's Power.
-- Flags are accessed with the expression `[FlagName]`. FlagName can include any of the prior elements, so something like `[Trait{this.Id}]` will give you a Flag that is different for every single Entity (e.g. `[Trait1]`, `[Trait3]`...). It's important to have previously Created the Flag with the Create or Update Flag function first, or it will throw an error.
+- Flags are accessed with the expression `[FlagName]`. FlagName can include any of the prior elements, so something like `[Trait{this.Id}]` will give you a Flag that is different for every single Entity (e.g. `[Trait1]`, `[Trait3]`...). It's important to have previously Created the Flag with the Create or Update Flag function first, or it will throw an error. **IMPORTANT: Flags can only be integer numbers.**
 - Expression Subfunctions can be included in the Formula, Boolean Expression, Text or Key fields. These are:
     - `rng(X,Y)`: Will be converted into an integer number between `X` and `Y`. Will throw an error if `X` is greater than `Y`.
     - `HasStatus(ENTITY, StatusName)`: Returns `true` if the Entity is afflicted with `StatusName`. Returns `false` otherwise.
