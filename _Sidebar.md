@@ -42,6 +42,8 @@
         * [ForceSkipTurn][forceskipturn]
         * [Teleport][teleport]
         * [GenerateStairs][generatestairs]
+        * [CheckCondition][checkcondition]
+        * [SetFlag][setflag]
 * [Glossary of terms][glossary]
 
 [home]: https://github.com/Shiigu/RogueCustoms/wiki
@@ -81,4 +83,6 @@
 [forceskipturn]: https://github.com/Shiigu/RogueCustoms/wiki/ForceSkipTurn
 [teleport]: https://github.com/Shiigu/RogueCustoms/wiki/Teleport
 [generatestairs]: https://github.com/Shiigu/RogueCustoms/wiki/GenerateStairs
+[checkcondition]: https://github.com/Shiigu/RogueCustoms/wiki/Check-Condition
+[setflag]: https://github.com/Shiigu/RogueCustoms/wiki/SetFlag
 [glossary]: https://github.com/Shiigu/RogueCustoms/wiki/Glossary
