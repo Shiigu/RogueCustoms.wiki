@@ -13,6 +13,6 @@
 
 **Result**:
 
-`Target` will take heal equal to `Power`. If the healing would take them over `MaxHP`, it will only heal up to `MaxHP` instead.
+`Target` will be healed by an amount equal to `Power`. If the healing would take them over `MaxHP`, it will only heal up to `MaxHP` instead.
 
 Returns `true` (Success) when `Target`'s `HP` was lower than their `MaxHP` upon trying to heal. Returns `false` (Failure) otherwise.
