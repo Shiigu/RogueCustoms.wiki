@@ -9,6 +9,7 @@
     * [Possible Items][possibleitems]
     * [Possible Traps][possibletraps]
     * [Possible GeneratorAlgorithms][possiblegeneratoralgorithms]
+  * [Tilesets][tilesetinfos]
   * [Factions][factioninfos]
   * Entities
     * [Characters][characters]
@@ -22,6 +23,7 @@
     * Available Functions for Effects
       * Meant for Attacks
         * [DealDamage][dealdamage]
+        * [BurnMP][burnmp]
         * [StealItem][stealitem]
       * Meant for Characters
         * [ReplaceConsoleRepresentation][replaceconsolerepresentation]
@@ -32,6 +34,7 @@
         * [PrintText][printtext]
         * [MessageBox][messagebox]
         * [HealDamage][healdamage]
+        * [ReplenishMP][replenishmp]
         * [GiveExperience][giveexperience]
         * [ApplyAlteredStatus][applyalteredstatus]
         * [ApplyStatAlteration][applystatalteration]
@@ -56,6 +59,7 @@
 [possibleitems]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleItems
 [possibletraps]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleTraps
 [possiblegeneratoralgorithms]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleGeneratorAlgorithms
+[tilesetinfos]: https://github.com/Shiigu/RogueCustoms/wiki/TilesetInfos
 [factioninfos]: https://github.com/Shiigu/RogueCustoms/wiki/FactionInfos
 [characters]: https://github.com/Shiigu/RogueCustoms/wiki/Characters
 [items]: https://github.com/Shiigu/RogueCustoms/wiki/Items
@@ -66,6 +70,7 @@
 [effects]: https://github.com/Shiigu/RogueCustoms/wiki/Effect
 [effectparameters]: https://github.com/Shiigu/RogueCustoms/wiki/Effect-Parameters
 [dealdamage]: https://github.com/Shiigu/RogueCustoms/wiki/DealDamage
+[burnmp]: https://github.com/Shiigu/RogueCustoms/wiki/BurnMP
 [stealitem]: https://github.com/Shiigu/RogueCustoms/wiki/StealItem
 [replaceconsolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ReplaceConsoleRepresentation
 [equip]: https://github.com/Shiigu/RogueCustoms/wiki/Equip
@@ -73,6 +78,7 @@
 [printtext]: https://github.com/Shiigu/RogueCustoms/wiki/PrintText
 [messagebox]: https://github.com/Shiigu/RogueCustoms/wiki/MessageBox
 [healdamage]: https://github.com/Shiigu/RogueCustoms/wiki/HealDamage
+[replenishmp]: https://github.com/Shiigu/RogueCustoms/wiki/ReplenishMP
 [giveexperience]: https://github.com/Shiigu/RogueCustoms/wiki/GiveExperience
 [applyalteredstatus]: https://github.com/Shiigu/RogueCustoms/wiki/ApplyAlteredStatus
 [applystatalteration]: https://github.com/Shiigu/RogueCustoms/wiki/ApplyStatAlteration
