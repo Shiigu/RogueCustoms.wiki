@@ -42,12 +42,15 @@ For either case, formulas can include dynamic parameters, which are obtained dir
         - `{[CHARACTER].Armor}`: Returns the Character's Armor.
         - `{[CHARACTER].HP}`: Returns the Character's HP.
         - `{[CHARACTER].MaxHP}`: Returns the Character's Max HP.
+        - `{[CHARACTER].MP}`: Returns the Character's MP.
+        - `{[CHARACTER].MaxMP}`: Returns the Character's Max MP.
         - `{[CHARACTER].Attack}`: Returns the Character's Attack.
         - `{[CHARACTER].Damage}`: Returns the Character's Damage. This in itself can be a Dice Notation expression.
         - `{[CHARACTER].Defense}`: Returns the Character's Defense.
         - `{[CHARACTER].Mitigation}`: Returns the Character's Mitigation.
         - `{[CHARACTER].Movement}`: Returns the Character's Movement.
         - `{[CHARACTER].HPRegeneration}`: Returns the Character's HPRegeneration.
+        - `{[CHARACTER].MPRegeneration}`: Returns the Character's MPRegeneration.
         - `{[CHARACTER].ExperiencePayout}`: Returns the Character's Experience Payout (after formula calculation).
     - For Items and Traps:
         - `{[ITEM].Owner}`: Returns the Name of the Item's current owner. Can be used to obtain the name of who's currently using an Item they have in the inventory, for example.
