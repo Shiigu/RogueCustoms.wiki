@@ -13,11 +13,14 @@ Its fields are:
 - `Faction`: The Id belonging to the Player's faction.
 - `StartsVisible`: If `false`, the Character will be invisible until an action involving them is performed.
 - `OnTurnStartActions`: Indicates a set of actions that can be autonomously performed at the start of a turn, regardless of equipped items. Actions are explained [Here][actionsandeffects]. The Dungeon Editor only allows adding and editing only one of these Actions for each Character.
+- `UsesMP`: Indicates whether the Character will have an MP and MP Regeneration stat. For Player Characters, this also indicates whether the MP bar will be visible.
 - `BaseHP`: The initial HP stat. Must be an integer.
+- `BaseMP`: The initial MP stat. Must be an integer.
 - `BaseAttack`: The initial Attack stat. Must be an integer.
 - `BaseDefense`: The initial Defense stat. Must be an integer.
 - `BaseMovement`: The initial Movement stat, indicating how many tiles the Character can move per turn. Must be an integer.
 - `BaseHPRegeneration`: The initial HP Regeneration stat.
+- `BaseMPRegeneration`: The initial MP Regeneration stat.
 - `BaseSightRange`: Indicates the Character's FOV. Can be `FullMap` (indicating they know the entire map from the start), `FullRoom` (indicating they can see the whole room they are in, or only the nearby tiles if in a Hallway) or an integer indicating how far they can see (this is lower in a Hallway). For Players, it also indicates how much of a map is shown in screen.
 - `KnowsAllCharacterPositions`: **Only applies for NPCs**. If `true`, the NPC will be aware of all the Characters that are present in the Floor, allowing it to chase those Characters, even if it hasn't seen them yet. It makes absolutely no difference if `BaseSightRange` is `FullMap`, of course.
 - `InventorySize`: Indicates how many items the Character can carry (not counting equipped ones).
@@ -33,10 +36,12 @@ Its fields are:
 - `ExperiencePayoutFormula`: Indicates the mathematical formula to calculate how much experience this Character gives when it uses the `GainExperience` action. `Level` can be used as a variable in the formula.
 - `ExperienceToLevelUpFormula`: Indicates the mathematical formula to calculate how much experience this Character needs to level up. `Level` can be used as a variable in the formula.
 - `MaxHPIncreasePerLevel`: How much Max HP the Character gains with every level past 1. **NOTE: Current HP is always maxed out upon leveling up.**
+- `MaxMPIncreasePerLevel`: How much Max MP the Character gains with every level past 1. **NOTE: Current MP is always maxed out upon leveling up.**
 - `AttackIncreasePerLevel`: How much Attack the Character gains with every level past 1.
 - `DefenseIncreasePerLevel`: How much Defense the Character gains with every level past 1.
 - `MovementIncreasePerLevel`: How much Movement the Character gains with every level past 1.
 - `HPRegenerationIncreasePerLevel`: How much HP Regeneration the Character gains with every level past 1.
+- `MPRegenerationIncreasePerLevel`: How much MP Regeneration the Character gains with every level past 1.
 
 There are also two dynamically calculated stats in a Character:
 - `Damage`: Indicates the overall damage-dealing capabilities. It`s a combination of the Character's Attack, the current Weapon's Power, and any Attack boosts and nerfs that currently apply.
