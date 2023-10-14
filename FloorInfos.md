@@ -7,6 +7,7 @@ Its fields are:
 - `MaxFloorLevel`: The highest Floor level in which this configuration applies. Both `MinFloorLevel` and `MaxFloorLevel` can be the same (meaning the Configuration only lasts for a single Floor), but `MaxFloorLevel` cannot be lower than `MinFloorLevel`. At least every Floor Level in the Dungeon must be part of a Floor Type.
 - `Width`: The Floor's Width in tiles. The packaged console application can show up to 64x32 tiles at the same time, but it supports more.
 - `Height`: The Floor's Height in tiles. The packaged console application can show up to 64x32 tiles at the same time, but it supports more.
+- `TileSetId`: The Id of the TileSet that will be used to display the Floor's visuals in-game. More information on how to compose them is present at [TilesetInfos][tilesetinfos].
 - `GenerateStairsOnStart`: If `true`, the stairs will be present on the Floor as soon as it's generated. Otherwise, you must set something or someone to `GenerateStairs` in some Action for the Stairs to spawn (otherwise you softlock).
 - `PossibleMonsters`: The list of `NPC`s, both allied and enemy, that can be spawned in the current floor. More information on how to compose them is present at [PossibleMonsters][possiblemonsters].
 - `SimultaneousMinMonstersAtStart`: Indicates the minimum amount of `NPC`s that the Floor will generate when it's created.
@@ -24,6 +25,7 @@ Its fields are:
 - `PossibleGeneratorAlgorithms`: The list of Floor Generation Algorithms that can be used to generate the current floor. More information on how to compose them is present at [PossibleGeneratorAlgorithms][possiblegeneratoralgorithms].
 - `OnFloorStartActions`: Indicates a set of actions that will be performed when the Floor is generated. Actions are explained [Here][actionsandeffects]. The Dungeon Editor only allows adding and editing a single Action for each FloorInfo.
 
+[tilesetinfos]: https://github.com/Shiigu/RogueCustoms/wiki/TilesetInfos
 [possiblemonsters]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleMonsters
 [possibleitems]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleItems
 [possibletraps]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleTraps
