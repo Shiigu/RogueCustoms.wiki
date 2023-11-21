@@ -5,7 +5,8 @@
 `Source` attempts to take an item from `Target`'s inventory and add it to their own.
 
 **Required Parameters**:
-- `Chance`: The odds (1 to 100) for `Target` to get an item stolen. If 100 or higher, a valid item will be guaranteed to be stolen (if there's any).
+- `Accuracy`: The odds (1 to 100) for `Target` to get an item stolen. It multiplies User's Accuracy if it's a Character.
+- `BypassAccuracyChecks`: If `false`, the Action's final Accuracy will be calculated as Accuracy * (`Source`'s Accuracy - `Target`'s Evasion) / 100. If `true`, the final Accuracy will be the same value as in `Accuracy`.
 - `Target`: The one who may get an item stolen. Normally the same object as in `Target`.
 - `CanStealEquippables`: If `true`, this Effect will work on items that are `Weapon` or `Armor`. If `false`, they will be ignored.
 - `CanStealConsumables`: If `true`, this Effect will work on items that are `Consumable`. If `false`, they will be ignored.
@@ -16,6 +17,8 @@ NOTE: While both `CanStealEquippables` and `CanStealConsumables` can be `false`,
 
 **Result**:
 
-`Target` will lose a non-Equipped item from their Inventory, and it will be transferred to `Source`'s Inventory. It may fail, either because the `Chance` check failed, because `Source`'s Inventory is full, or because `Target` does not have a non-Equipped item that can be stolen (inferred from the values of `CanStealEquippables` and `CanStealConsumables`).
+`Target` will lose a non-Equipped item from their Inventory, and it will be transferred to `Source`'s Inventory. It may fail, either because the `Accuracy` check failed, because `Source`'s Inventory is full, or because `Target` does not have a non-Equipped item that can be stolen (inferred from the values of `CanStealEquippables` and `CanStealConsumables`).
 
-Returns `true` (Success) if `Target` got an item stolen. Returns `false` (Failure) otherwise.
+Returns `true` (Success) if `Target` got an item stolen. Returns `false` (Failure) otherwise, or if `Target` is not a Character.
+
+**Throws an error if `Source` is not a Character.**

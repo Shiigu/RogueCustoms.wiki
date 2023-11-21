@@ -7,7 +7,8 @@
 **Required Parameters**:
 - `Id`: The Altered Status's `ClassId`.
 - `Target`: Who is going to recieve the Altered Status. Normally the same object as in `Target`.
-- `Chance`: The odds (1 to 100) for the Altered Status to be applied. If 100 or higher, it will always be applied.
+- `Accuracy`: The odds (1 to 100) for the Altered Status to be applied. It multiplies User's Accuracy if it's a Character.
+- `BypassAccuracyChecks`: If `false`, the Action's final Accuracy will be calculated as Accuracy * (`Source`'s Accuracy - `Target`'s Evasion) / 100. If `true`, the final Accuracy will be the same value as in `Accuracy`.
 - `Power`: Sets the Altered Status's `Power` value.
 - `TurnLength`: The amount of turns the Altered Status will last. If lower than 0, it will last forever until Cleansed.
 
@@ -17,4 +18,4 @@
 
 `Target` will be inflicted the Altered Status, if it succeeds. It can fail if the Altered Status's `CanStack` and `CanOverwrite` are both at `false` and `Target` is already inflicted by this status.
 
-Returns `true` (Success) if the Altered Status is applied. Returns `false` (Failure) otherwise.
+Returns `true` (Success) if the `Accuracy` check succeeds, and thus the Altered Status is applied. Returns `false` (Failure) otherwise, or if `Target` is not a Character.

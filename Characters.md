@@ -12,7 +12,7 @@ Its fields are:
 - `RequiresNamePrompt`: **Only applies to PlayerClass**. If `true`, the Console Client will request to enter a name for the Player Character if this Class is picked.
 - `Faction`: The Id belonging to the Player's faction.
 - `StartsVisible`: If `false`, the Character will be invisible until an action involving them is performed.
-- `OnTurnStartActions`: Indicates a set of actions that can be autonomously performed at the start of a turn, regardless of equipped items. Actions are explained [Here][actionsandeffects]. The Dungeon Editor only allows adding and editing only one of these Actions for each Character.
+- `OnTurnStart`: Indicates an Action that can be autonomously performed at the start of a turn, regardless of equipped items. Actions are explained [Here][actionsandeffects].
 - `UsesMP`: Indicates whether the Character will have an MP and MP Regeneration stat. For Player Characters, this also indicates whether the MP bar will be visible.
 - `BaseHP`: The initial HP stat. Must be an integer.
 - `BaseMP`: The initial MP stat. Must be an integer.
@@ -29,9 +29,11 @@ Its fields are:
 - `StartingArmor`: Indicates the Id of the `Armor` the Character starts with. Said Armor must be defined in the Items section. **This MUST be set!**
 - `StartingInventory`: Indicates the Ids of all the Items (either Consumables or Equippable) the Character starts with. Can be empty, and cannot be larger than `InventorySize`. To have more than one of each Item, you have to include them more than once.
 - `CanGainExperience`: Indicates if the Character is a valid recipient of the `GainExperience` action.
-- `OnAttackActions`: Indicates a set of actions that can be performed when targeting, regardless of the owned items. Actions are explained [Here][actionsandeffects].
-- `OnAttackedActions`: Indicates a set of actions that can be autonomously performed when attacked, regardless of the equipped  items. Actions are explained [Here][actionsandeffects]. The Dungeon Editor only allows adding and editing only one of these Actions for each Character.
-- `OnDeathActions`: Indicates a set of actions that will be autonomously performed once the Character dies, regardless of the equipped items. Actions are explained [Here][actionsandeffects]. The Dungeon Editor only allows adding and editing only one of these Actions for each Character.
+- `OnSpawn`: **Only applies for NPCs**. Indicates an Action that can be autonomously performed when the NPC is generated. Unlike other Actions, this does not turn an invisible NPC visible. Actions are explained [Here][actionsandeffects].
+- `OnAttack`: Indicates a set of actions that can be performed when targeting, regardless of the owned items. Depending on the Functions that get called, `OnAttack` can trigger a target's `OnAttacked` Actions. Actions are explained [Here][actionsandeffects].
+- `OnInteracted`: **Only applies for NPCs**. Indicates a set of actions that, when the Player targets the NPC, will show up as selectable Actions. These Actions will never trigger an NPC's `OnAttacked`, and may not end the turn when used. Actions are explained [Here][actionsandeffects].
+- `OnAttacked`: Indicates an Action that can be autonomously performed when attacked, regardless of the equipped items. Actions are explained [Here][actionsandeffects].
+- `OnDeath`: Indicates an Action that will be autonomously performed once the Character dies, regardless of the equipped items. Actions are explained [Here][actionsandeffects].
 - `MaxLevel`: Indicates the level in which the Character can't gain any more experience.
 - `ExperiencePayoutFormula`: Indicates the mathematical formula to calculate how much experience this Character gives when it uses the `GainExperience` action. `Level` can be used as a variable in the formula.
 - `ExperienceToLevelUpFormula`: Indicates the mathematical formula to calculate how much experience this Character needs to level up. `Level` can be used as a variable in the formula.

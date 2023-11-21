@@ -44,6 +44,7 @@
         * [CleanseStatAlterations][cleansestatalterations]
         * [ForceSkipTurn][forceskipturn]
         * [Teleport][teleport]
+        * [ToggleVisibility][togglevisibility]
         * [GenerateStairs][generatestairs]
         * [CheckCondition][checkcondition]
         * [SetFlag][setflag]
@@ -88,6 +89,7 @@
 [cleansestatalterations]: https://github.com/Shiigu/RogueCustoms/wiki/CleanseStatAlterations
 [forceskipturn]: https://github.com/Shiigu/RogueCustoms/wiki/ForceSkipTurn
 [teleport]: https://github.com/Shiigu/RogueCustoms/wiki/Teleport
+[togglevisibility]: https://github.com/Shiigu/RogueCustoms/wiki/ToggleVisibility
 [generatestairs]: https://github.com/Shiigu/RogueCustoms/wiki/GenerateStairs
 [checkcondition]: https://github.com/Shiigu/RogueCustoms/wiki/CheckCondition
 [setflag]: https://github.com/Shiigu/RogueCustoms/wiki/SetFlag

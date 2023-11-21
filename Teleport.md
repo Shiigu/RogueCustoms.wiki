@@ -5,13 +5,14 @@
 `Source` attempts to teleport `Target` to another empty tile.
 
 **Required Parameters**:
-- `Chance`: The odds (1 to 100) for `Target` to be teleported. If 100 or higher, it will be guaranteed to be teleported.
+- `Accuracy`: The odds (1 to 100) for `Target` to be teleported. It multiplies User's Accuracy if it's a Character.
+- `BypassAccuracyChecks`: If `false`, the Action's final Accuracy will be calculated as Accuracy * (`Source`'s Accuracy - `Target`'s Evasion) / 100. If `true`, the final Accuracy will be the same value as in `Accuracy`.
 - `Target`: The one who will be teleported. Normally the same object as in `Target`.
 
 **Optional Parameters**: None
 
 **Result**:
 
-`Target` will be teleported to an empty Floor tile somewhere in the Floor, if it succeeds. It may fail, either because the `Chance` check failed, or because `Target` was in a Hallway tile.
+`Target` will be teleported to an empty Floor tile somewhere in the Floor, if it succeeds. It may fail, either because the `Accuracy` check failed, or because `Target` was in a Hallway tile.
 
-Returns `true` (Success) if `Target` was teleported. Returns `false` (Failure) otherwise.
+Returns `true` (Success) if `Target` was teleported. Returns `false` (Failure) otherwise, or if `Target` is not a Character.

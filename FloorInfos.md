@@ -23,7 +23,7 @@ Its fields are:
 - `OddsForExtraConnections`: Indicates the odds (1 to 100) in which the game will try to generate an extra hallway between two rooms. Does nothing if `MaxConnectionsBetweenRooms` is lower than 2.
 - `RoomFusionOdds`: Indicates the odds (1 to 100) in which the game will try to fuse two rooms. Does nothing if the generation algorithm prevents generating more than one non-Dummy room. A given Room can't be fused more than once, and Rooms can't be fused if there are no more than two non-Dummy Rooms.
 - `PossibleGeneratorAlgorithms`: The list of Floor Generation Algorithms that can be used to generate the current floor. More information on how to compose them is present at [PossibleGeneratorAlgorithms][possiblegeneratoralgorithms].
-- `OnFloorStartActions`: Indicates a set of actions that will be performed when the Floor is generated. Actions are explained [Here][actionsandeffects]. The Dungeon Editor only allows adding and editing a single Action for each FloorInfo.
+- `OnFloorStartActions`: Indicates an Action that will be performed when the Floor is generated. Actions are explained [Here][actionsandeffects].
 
 [tilesetinfos]: https://github.com/Shiigu/RogueCustoms/wiki/TilesetInfos
 [possiblemonsters]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleMonsters

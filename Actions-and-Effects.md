@@ -22,6 +22,7 @@ Regardless of the name of the Action field, it has the following fields:
 - `CooldownBetweenUses`: Minimum amount of turns between each time the Action is performed. If 0 or 1, the Action effectively has no cooldown whatsoever.
 - `MaximumUses`: The maximum amount of uses until the Action becomes permanently unusable. If 0, the Action can be used as many times as possible.
 - `MPCost`: The minimum `MP` the Character must have to be able to perform the Action. If `MPCost` is higher than 0, a Character whose `UsesMP` is `false` will NEVER be able to perform the Action.
+- `FinishesTurnWhenUsed`: If `true`, the Character's turn will be finished when they perform this Action. Several types of Actions have this value fixed to `true` in the Dungeon Editor.
 - `Effect`: Represents the first function that will be called when the Action is executed. Effects are explained [Here][effects].
 
 [effects]: https://github.com/Shiigu/RogueCustoms/wiki/Effect
