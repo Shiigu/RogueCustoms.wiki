@@ -2,11 +2,11 @@
 
 **Description**:
 
-`Source` attempts to make `Target` invisible if it's visible, or viceverse.
+`Source` attempts to make `Target` invisible if it's visible, or viceversa.
 
 **Required Parameters**:
 - `Accuracy`: The odds (1 to 100) for `Target` to get their visibility changed. It multiplies User's Accuracy if it's a Character.
-- `BypassAccuracyChecks`: If `false`, the Action's final Accuracy will be calculated as Accuracy * (`Source`'s Accuracy - `Target`'s Evasion) / 100. If `true`, the final Accuracy will be the same value as in `Accuracy`.
+- `BypassesAccuracyCheck`: If `false`, the Action's final Accuracy will be calculated as Accuracy * (`Source`'s Accuracy - `Target`'s Evasion) / 100. If `true`, the final Accuracy will be the same value as in `Accuracy`.
 - `Target`: The one who will get their visibility changed. Normally the same object as in `Target`.
 
 **Optional Parameters**: None

@@ -24,18 +24,21 @@
       * Meant for Attacks
         * [DealDamage][dealdamage]
         * [BurnMP][burnmp]
+        * [RemoveHunger][removehunger]
         * [StealItem][stealitem]
       * Meant for Characters
         * [ReplaceConsoleRepresentation][replaceconsolerepresentation]
+        * [ResetConsoleRepresentation][resetconsolerepresentation]
       * Meant for Items
-        * [Equip][equip]
         * [Remove][remove]
       * Meant for Anyone
         * [PrintText][printtext]
         * [MessageBox][messagebox]
         * [HealDamage][healdamage]
         * [ReplenishMP][replenishmp]
+        * [ReplenishHunger][replenishhunger]
         * [GiveExperience][giveexperience]
+        * [GiveItem][giveitem]
         * [ApplyAlteredStatus][applyalteredstatus]
         * [ApplyStatAlteration][applystatalteration]
         * [CleanseAlteredStatus][cleansealteredstatus]
@@ -43,8 +46,12 @@
         * [CleanseAllAlteredStatuses][cleanseallalteredstatuses]
         * [CleanseStatAlterations][cleansestatalterations]
         * [ForceSkipTurn][forceskipturn]
+        * [PlaceTrap][placetrap]
+        * [ReviveNPC][revivenpc]
+        * [SpawnNPC][spawnnpc]
         * [Teleport][teleport]
         * [ToggleVisibility][togglevisibility]
+        * [TransformTile][transformtile]
         * [GenerateStairs][generatestairs]
         * [CheckCondition][checkcondition]
         * [SetFlag][setflag]
@@ -72,15 +79,19 @@
 [effectparameters]: https://github.com/Shiigu/RogueCustoms/wiki/Effect-Parameters
 [dealdamage]: https://github.com/Shiigu/RogueCustoms/wiki/DealDamage
 [burnmp]: https://github.com/Shiigu/RogueCustoms/wiki/BurnMP
+[removehunger]: https://github.com/Shiigu/RogueCustoms/wiki/RemoveHunger
 [stealitem]: https://github.com/Shiigu/RogueCustoms/wiki/StealItem
 [replaceconsolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ReplaceConsoleRepresentation
+[resetconsolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ResetConsoleRepresentation
 [equip]: https://github.com/Shiigu/RogueCustoms/wiki/Equip
 [remove]: https://github.com/Shiigu/RogueCustoms/wiki/Remove
 [printtext]: https://github.com/Shiigu/RogueCustoms/wiki/PrintText
 [messagebox]: https://github.com/Shiigu/RogueCustoms/wiki/MessageBox
 [healdamage]: https://github.com/Shiigu/RogueCustoms/wiki/HealDamage
 [replenishmp]: https://github.com/Shiigu/RogueCustoms/wiki/ReplenishMP
+[replenishhunger]: https://github.com/Shiigu/RogueCustoms/wiki/ReplenishHunger
 [giveexperience]: https://github.com/Shiigu/RogueCustoms/wiki/GiveExperience
+[giveitem]: https://github.com/Shiigu/RogueCustoms/wiki/GiveItem
 [applyalteredstatus]: https://github.com/Shiigu/RogueCustoms/wiki/ApplyAlteredStatus
 [applystatalteration]: https://github.com/Shiigu/RogueCustoms/wiki/ApplyStatAlteration
 [cleansealteredstatus]: https://github.com/Shiigu/RogueCustoms/wiki/CleanseAlteredStatus
@@ -88,8 +99,12 @@
 [cleanseallalteredstatuses]: https://github.com/Shiigu/RogueCustoms/wiki/CleanseAllAlteredStatuses
 [cleansestatalterations]: https://github.com/Shiigu/RogueCustoms/wiki/CleanseStatAlterations
 [forceskipturn]: https://github.com/Shiigu/RogueCustoms/wiki/ForceSkipTurn
+[placetrap]: https://github.com/Shiigu/RogueCustoms/wiki/PlaceTrap
+[revivenpc]: https://github.com/Shiigu/RogueCustoms/wiki/ReviveNPC
+[spawnnpc]: https://github.com/Shiigu/RogueCustoms/wiki/SpawnNPC
 [teleport]: https://github.com/Shiigu/RogueCustoms/wiki/Teleport
 [togglevisibility]: https://github.com/Shiigu/RogueCustoms/wiki/ToggleVisibility
+[transformtile]: https://github.com/Shiigu/RogueCustoms/wiki/TransformTile
 [generatestairs]: https://github.com/Shiigu/RogueCustoms/wiki/GenerateStairs
 [checkcondition]: https://github.com/Shiigu/RogueCustoms/wiki/CheckCondition
 [setflag]: https://github.com/Shiigu/RogueCustoms/wiki/SetFlag

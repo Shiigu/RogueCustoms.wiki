@@ -6,7 +6,7 @@
 
 **Required Parameters**:
 - `Accuracy`: The odds (1 to 100) for the Stat Alterations to be removed. It multiplies User's Accuracy if it's a Character.
-- `BypassAccuracyChecks`: If `false`, the Action's final Accuracy will be calculated as Accuracy * (`Source`'s Accuracy - `Target`'s Evasion) / 100. If `true`, the final Accuracy will be the same value as in `Accuracy`.
+- `BypassesAccuracyCheck`: If `false`, the Action's final Accuracy will be calculated as Accuracy * (`Source`'s Accuracy - `Target`'s Evasion) / 100. If `true`, the final Accuracy will be the same value as in `Accuracy`.
 - `Target`: Who is going to get the Stat Alterations removed. Normally the same object as in `Target`.
 
 **Optional Parameters**: None

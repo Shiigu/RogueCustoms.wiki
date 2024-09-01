@@ -15,6 +15,7 @@ Its fields are:
 - `OnAttacked`: Indicates an Action that can be autonomously performed, if a Character equipping it is attacked. Actions are explained [Here][actionsandeffects].
 - `OnStepped`: Indicates an Action that can be autonomously performed if an Item, when in the Floor, is stepped on by a Character. Actions are explained [Here][actionsandeffects].
 - `OnUse`: Indicates an Action that can be performed by a Character when using the Item. Actions are explained [Here][actionsandeffects]. The Dungeon Editor only allows adding, editing and removing this Action if the Item is a `Consumable`.
+- `OnDeath`: Indicates an Action that can be performed when a Character owning the Item dies. Actions are explained [Here][actionsandeffects].
 
 [consolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ConsoleRepresentation
 [actionsandeffects]: https://github.com/Shiigu/RogueCustoms/wiki/Actions-and-Effects
