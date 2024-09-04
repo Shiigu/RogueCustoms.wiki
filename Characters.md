@@ -14,13 +14,16 @@ Its fields are:
 - `StartsVisible`: If `false`, the Character will be invisible until an action involving them is performed.
 - `OnTurnStart`: Indicates an Action that can be autonomously performed at the start of a turn, regardless of equipped items. Actions are explained [Here][actionsandeffects].
 - `UsesMP`: Indicates whether the Character will have an MP and MP Regeneration stat. For Player Characters, this also indicates whether the MP bar will be visible.
+- `UsesHunger`: Indicates whether the Character will have a Hunger and Hunger Degeneration stat. For Player Characters, this also indicates whether the Hunger bar will be visible.
 - `BaseHP`: The initial HP stat. Must be an integer.
 - `BaseMP`: The initial MP stat. Must be an integer.
 - `BaseAttack`: The initial Attack stat. Must be an integer.
 - `BaseDefense`: The initial Defense stat. Must be an integer.
 - `BaseMovement`: The initial Movement stat, indicating how many tiles the Character can move per turn. Must be an integer.
-- `BaseHPRegeneration`: The initial HP Regeneration stat.
-- `BaseMPRegeneration`: The initial MP Regeneration stat.
+- `BaseHunger`: The initial Hunger stat. Must be an integer.
+- `BaseHPRegeneration`: The initial rate in which HP will be increased per turn.
+- `BaseMPRegeneration`: The initial rate in which MP will be increased per turn.
+- `HungerDegeneration`: The rate in which Hunger will be reduced per turn.
 - `BaseSightRange`: Indicates the Character's FOV. Can be `FullMap` (indicating they know the entire map from the start), `FullRoom` (indicating they can see the whole room they are in, or only the nearby tiles if in a Hallway) or an integer indicating how far they can see (this is lower in a Hallway). For Players, it also indicates how much of a map is shown in screen.
 - `KnowsAllCharacterPositions`: **Only applies for NPCs**. If `true`, the NPC will be aware of all the Characters that are present in the Floor, allowing it to chase those Characters, even if it hasn't seen them yet. It makes absolutely no difference if `BaseSightRange` is `FullMap`, of course.
 - `InventorySize`: Indicates how many items the Character can carry (not counting equipped ones).
