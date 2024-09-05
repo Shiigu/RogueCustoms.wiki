@@ -20,6 +20,7 @@ Its fields are:
 - `AlteredStatuses`: Contains all the Altered Statuses in the Dungeon. More information on how to compose them is present at [Altered Statuses][alteredstatuses].
 
 [localeinfos]: https://github.com/Shiigu/RogueCustoms/wiki/LocaleInfos
+[floorinfos]: https://github.com/Shiigu/RogueCustoms/wiki/FloorInfos
 [factioninfos]: https://github.com/Shiigu/RogueCustoms/wiki/FactionInfos
 [characters]: https://github.com/Shiigu/RogueCustoms/wiki/Characters
 [items]: https://github.com/Shiigu/RogueCustoms/wiki/Items
