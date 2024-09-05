@@ -1,3 +1,5 @@
+**NOTE: From here on the information is entirely technical. It's not required to read, given the Dungeon Editor should provide sufficient information. However, if you want to know what each element does, you're welcome.**
+
 ## The root
 
 Present at the root of the JSON file, this contains all the information pertaining the entire dungeon.
