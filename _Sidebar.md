@@ -8,7 +8,8 @@
     * [Possible Monsters][possiblemonsters]
     * [Possible Items][possibleitems]
     * [Possible Traps][possibletraps]
-    * [Possible GeneratorAlgorithms][possiblegeneratoralgorithms]
+    * [Keys and Doors][keysanddoors]
+    * [Possible GeneratorAlgorithms][possiblelayouts]
   * [Tilesets][tilesetinfos]
   * [Factions][factioninfos]
   * Entities
@@ -66,7 +67,8 @@
 [possiblemonsters]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleMonsters
 [possibleitems]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleItems
 [possibletraps]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleTraps
-[possiblegeneratoralgorithms]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleGeneratorAlgorithms
+[keysanddoors]: https://github.com/Shiigu/RogueCustoms/wiki/Keys-and-Doors
+[possiblelayouts]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleLayouts
 [tilesetinfos]: https://github.com/Shiigu/RogueCustoms/wiki/TilesetInfos
 [factioninfos]: https://github.com/Shiigu/RogueCustoms/wiki/FactionInfos
 [characters]: https://github.com/Shiigu/RogueCustoms/wiki/Characters
