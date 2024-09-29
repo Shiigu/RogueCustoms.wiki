@@ -5,7 +5,7 @@
 `Source` attempts to teleport `Target` to another empty tile.
 
 **Required Parameters**:
-- `Accuracy`: The odds (1 to 100) for `Target` to be teleported. It multiplies User's Accuracy if it's a Character.
+- `Accuracy`: The odds (0 to 100) for `Target` to be teleported. It multiplies User's Accuracy if it's a Character.
 - `BypassesAccuracyCheck`: If `false`, the Action's final Accuracy will be calculated as Accuracy * (`Source`'s Accuracy - `Target`'s Evasion) / 100. If `true`, the final Accuracy will be the same value as in `Accuracy`.
 - `Target`: The one who will be teleported. Normally the same object as in `Target`.
 

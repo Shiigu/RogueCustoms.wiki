@@ -6,7 +6,7 @@
 
 **Required Parameters**:
 - `TileType`: The type this Tile will be converted to. Currently, it's either `Wall` or `Floor`.
-- `Accuracy`: The odds (1 to 100) for the Tile to be transformed. It multiplies User's Accuracy if it's a Character.
+- `Accuracy`: The odds (0 to 100) for the Tile to be transformed. It multiplies User's Accuracy if it's a Character.
 - `BypassesAccuracyCheck`: If `false`, the Action's final Accuracy will be calculated as Accuracy * `Source`'s Accuracy / 100. If `true`, the final Accuracy will be the same value as in `Accuracy`.
 
 **Optional Parameters**: None

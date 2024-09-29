@@ -6,7 +6,7 @@
 
 **Required Parameters**:
 - `Id`: The Id of the NPC that would be spawned.
-- `Accuracy`: The odds (1 to 100) for `Source` to spawn an NPC. It multiplies User's Accuracy if it's a Character.
+- `Accuracy`: The odds (0 to 100) for `Source` to spawn an NPC. It multiplies User's Accuracy if it's a Character.
 - `BypassesAccuracyCheck`: If `false`, the Action's final Accuracy will be calculated as Accuracy * (`Source`'s Accuracy - `Target`'s Evasion) / 100. If `true`, the final Accuracy will be the same value as in `Accuracy`.
 
 **Optional Parameters**: None
