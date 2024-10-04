@@ -7,7 +7,7 @@ The list of Characters is split into two: PlayerClasses (which must only include
 Its fields are:
 - `Id`: The Character's Id.
 - `Name`: The Character's name. Can be the name of a Key in the `Locales` Key-Pair section. If `RequiresNamePrompt` is `true`, this will show up as a default name in the Select Name's Console Client window.
-- `Description`: Currently unused in the Console Client. Can be the name of a Key in the `Locales` Key-Pair section.
+- `Description`: Currently unused in the Console Client. Can be the name of a Key in the `Locales` Key-Value pair section.
 - `ConsoleRepresentation`: Indicates how it will be shown in the Console Client. Console Representations are explained [Here][consolerepresentation].
 - `RequiresNamePrompt`: **Only applies to PlayerClass**. If `true`, the Console Client will request to enter a name for the Player Character if this Class is picked.
 - `Faction`: The Id belonging to the Player's faction.
@@ -23,10 +23,15 @@ Its fields are:
 - `BaseHunger`: The initial Hunger stat. Must be an integer.
 - `BaseHPRegeneration`: The initial rate in which HP will be increased per turn.
 - `BaseMPRegeneration`: The initial rate in which MP will be increased per turn.
-- `HungerDegeneration`: The rate in which Hunger will be reduced per turn.
+- `HungerDegeneration`: The rate in which Hunger will be reduced per turn. This is not set on the character, but rather by the Floor they are present in.
 - `BaseSightRange`: Indicates the Character's FOV. Can be `FullMap` (indicating they know the entire map from the start), `FullRoom` (indicating they can see the whole room they are in, or only the nearby tiles if in a Hallway) or an integer indicating how far they can see (this is lower in a Hallway). For Players, it also indicates how much of a map is shown in screen.
 - `KnowsAllCharacterPositions`: **Only applies for NPCs**. If `true`, the NPC will be aware of all the Characters that are present in the Floor, allowing it to chase those Characters, even if it hasn't seen them yet. It makes absolutely no difference if `BaseSightRange` is `FullMap`, of course.
 - `InventorySize`: Indicates how many items the Character can carry (not counting equipped ones).
+- `AIType`: **Only applies for NPCs**. Indicates the way the NPC will decide to pick an Action. Currently, there are four types:
+    - `Default`: The initial weights to pick an Action take the relation between its MP Cost and the Character's remaining MP. Less expensive Actions will be preferred, but not by much.
+    - `Random`: This was the only AI Type present in the original Release. It will pick Actions at random, with no semblance of strategy.
+    - `Cost-Efficient`: The initial weights to pick an Action take heavy importance on the relation between its MP Cost and the Character's remaining MP. Less expensive Actions will be preferred most of the time.
+    - `All-Out`: It has no concern on how MP-consuming an Action is. It will prefer taking the best course of strategy, even if that means running out of MP quickly.
 - `AIOddsToUseActionsOnSelf`: **Only applies for NPCs**. Indicates the odds in which each NPC can use an Action that targets themselves instead of an Action that targets a valid target they can see. An NPC cannot try to perform the same Action on themselves in consecutive turns.
 - `StartingWeapon`: Indicates the Id of the `Weapon` the Character starts with. Said Weapon must be defined in the Items section. **This MUST be set!**
 - `StartingArmor`: Indicates the Id of the `Armor` the Character starts with. Said Armor must be defined in the Items section. **This MUST be set!**
