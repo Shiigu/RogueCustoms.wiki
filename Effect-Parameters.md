@@ -29,7 +29,8 @@ It represents an expression to calculate. It shows up as a TextBox in the Dungeo
 
 There are two possible formulas:
 - Dice Notation: Values can take the form of the Dice Notation used in the Dungeons&Dragons franchise. Rogue Customs uses the D20Tek library to evaluate these values. You can find more information [here][D20Tek].
-- Mathematical Expression: Rogue Customs uses the MathEval library to evaluate mathematical expressions. You can find more information [here][MathEval].
+- Ranges: A expression of the type `[X;Y]` will be read by the game as wanting a random number no lower than `X`, and no higher than `Y`.
+- Expression: Rogue Customs uses a wide assortment of Functions to calculate expressions. You can find more information [here][functions].
 
 For either case, formulas can include dynamic parameters, which are obtained directly from the objects involved in the current Effect Call:
 - `{this.[FIELD]}`, `{source.[FIELD]}` and `{target.[FIELD]}` can return fields from any of the objects the Action is tied to:
@@ -38,19 +39,24 @@ For either case, formulas can include dynamic parameters, which are obtained dir
         - `{[ENTITY].ClassId}`: Returns the Entity's Class Id. Useful for Actions that can only be used or cannot be used against certain enemies (for example, an otherwise-powerful item not being usable against a boss).
         - `{[ENTITY].Name}`: Returns the Entity's Name. Works exactly the same as using `{[ENTITY]}`.
     - For Characters:
+        - `{[CHARACTER].Level}`: Returns the Character's Level.
         - `{[CHARACTER].Weapon}`: Returns the Character's Weapon.
         - `{[CHARACTER].Armor}`: Returns the Character's Armor.
         - `{[CHARACTER].HP}`: Returns the Character's HP.
         - `{[CHARACTER].MaxHP}`: Returns the Character's Max HP.
         - `{[CHARACTER].MP}`: Returns the Character's MP.
         - `{[CHARACTER].MaxMP}`: Returns the Character's Max MP.
+        - `{[CHARACTER].Hunger}`: Returns the Character's Hunger.
+        - `{[CHARACTER].MaxHunger}`: Returns the Character's Max Hunger.
         - `{[CHARACTER].Attack}`: Returns the Character's Attack.
-        - `{[CHARACTER].Damage}`: Returns the Character's Damage. This in itself can be a Dice Notation expression.
+        - `{[CHARACTER].Damage}`: Returns the Character's Damage.
         - `{[CHARACTER].Defense}`: Returns the Character's Defense.
         - `{[CHARACTER].Mitigation}`: Returns the Character's Mitigation.
         - `{[CHARACTER].Movement}`: Returns the Character's Movement.
-        - `{[CHARACTER].HPRegeneration}`: Returns the Character's HPRegeneration.
-        - `{[CHARACTER].MPRegeneration}`: Returns the Character's MPRegeneration.
+        - `{[CHARACTER].HPRegeneration}`: Returns the Character's HP Regeneration.
+        - `{[CHARACTER].MPRegeneration}`: Returns the Character's MP Regeneration.
+        - `{[CHARACTER].Stat:StatId}`: Returns the Character's current value for the Stat whose Id is `StatId`. It's the only way to access Custom Stats, but can be used for all the aforementioned stats as well.
+        - `{[CHARACTER].MaxStat:StatId}`: Returns the Character's maximum value for the Stat whose Id is `StatId`. It's the only way to access Custom Stats, but can be used for all the aforementioned stats as well. If the Stat does not have a maximum value, it will return the current value.
         - `{[CHARACTER].ExperiencePayout}`: Returns the Character's Experience Payout (after formula calculation).
     - For Items and Traps:
         - `{[ITEM].Owner}`: Returns the Name of the Item's current owner. Can be used to obtain the name of who's currently using an Item they have in the inventory, for example.
@@ -58,12 +64,7 @@ For either case, formulas can include dynamic parameters, which are obtained dir
     - For Altered Statuses:
         - `{[ALTERED STATUS].TurnLength}`: Returns how many turns the Altered Status lasts.
         - `{[ALTERED STATUS].Power}`: Returns the Altered Status's Power.
-- Flags are accessed with the expression `[FlagName]`. FlagName can include any of the prior elements, so something like `[Trait{this.Id}]` will give you a Flag that is different for every single Entity (e.g. `[Trait1]`, `[Trait3]`...). It's important to have previously Created the Flag with the Create or Update Flag function first, or it will throw an error. **IMPORTANT: Flags can only be integer numbers.**
-- Expression Subfunctions can be included in the Formula, Boolean Expression, Text or Key fields. These are:
-    - `rng(X,Y)`: Will be converted into an integer number between `X` and `Y`. Will throw an error if `X` is greater than `Y`.
-    - `HasStatus(ENTITY, StatusName)`: Returns `true` if the Entity is afflicted with `StatusName`. Returns `false` otherwise.
-    - `DoesNotHaveStatus(ENTITY, StatusName)`: Returns `true` if the Entity is NOT afflicted with `StatusName`. Returns `false` otherwise.
-    - `FlagExists(FlagName)`: Returns `true` if the current Floor has a Flag whose Key is `FlagName`. Returns `false` otherwise.
+- Flags are accessed with the expression `[FlagName]`. FlagName can include any of the prior elements, so something like `[Trait{this.Id}]` will give you a Flag that is different for every single Entity (e.g. `[Trait1]`, `[Trait3]`...). Flags can be of any type. It's important to have previously Created the Flag with the Create or Update Flag function first, or it will throw an error. 
 
 For example, assuming a Character `Source` has an `Attack` stat of 3, an expression of `({source.Attack} * 2)d6` will be converted into `6d6`.
 
@@ -114,4 +115,4 @@ Rogue Customs uses the MathEval library to evaluate boolean expressions. You can
 Exclusive to the Create or Update Flag function. It looks and works like the Text field, but values that look like LocaleEntry keys won't be localized, and kept as-is.
 
 [D20Tek]: https://dev.azure.com/d20Tek/Libraries/_git/dicenotation?path=/docs/DiceNotationExamples.md&_a=preview
-[MathEval]: https://matheval.org/math-expression-eval-for-c-sharp/#op-constants-funcs
+[functions]: https://github.com/Shiigu/RogueCustoms/wiki/Functions

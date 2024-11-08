@@ -4,14 +4,19 @@
 * [How to make a Dungeon][howtomakeadungeon]
   * [The root][root]
   * [Locales][localeinfos]
+  * [Special Tiles][specialtiles]
+  * [Tilesets][tilesetinfos]
   * [Floor Types][floorinfos]
     * [Possible Monsters][possiblemonsters]
     * [Possible Items][possibleitems]
     * [Possible Traps][possibletraps]
+    * [Possible Special Tiles][possiblespecialtiles]
     * [Keys and Doors][keysanddoors]
     * [Possible GeneratorAlgorithms][possiblelayouts]
   * [Tilesets][tilesetinfos]
   * [Factions][factioninfos]
+  * [Attack Elements][elementinfos]
+  * [Stats][statinfos]
   * Entities
     * [Characters][characters]
     * [Items][items]
@@ -30,6 +35,8 @@
       * Meant for Characters
         * [ReplaceConsoleRepresentation][replaceconsolerepresentation]
         * [ResetConsoleRepresentation][resetconsolerepresentation]
+        * [LearnScript][learnscript]
+        * [ForgetScript][forgetscript]
       * Meant for Items
         * [Remove][remove]
       * Meant for Anyone
@@ -56,6 +63,8 @@
         * [GenerateStairs][generatestairs]
         * [CheckCondition][checkcondition]
         * [SetFlag][setflag]
+        * [CallScript][callscript]
+* [Functions][functions]
 * [Glossary of terms][glossary]
 
 [home]: https://github.com/Shiigu/RogueCustoms/wiki
@@ -63,14 +72,19 @@
 [howtomakeadungeon]: https://github.com/Shiigu/RogueCustoms/wiki/How-to-make-a-Dungeon
 [root]: https://github.com/Shiigu/RogueCustoms/wiki/The-root
 [localeinfos]: https://github.com/Shiigu/RogueCustoms/wiki/LocaleInfos
+[specialtiles]: https://github.com/Shiigu/RogueCustoms/wiki/SpecialTiles
+[tilesetinfos]: https://github.com/Shiigu/RogueCustoms/wiki/TilesetInfos
 [floorinfos]: https://github.com/Shiigu/RogueCustoms/wiki/FloorInfos
 [possiblemonsters]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleMonsters
 [possibleitems]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleItems
 [possibletraps]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleTraps
+[possiblespecialtiles]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleSpecialTiles
 [keysanddoors]: https://github.com/Shiigu/RogueCustoms/wiki/Keys-and-Doors
 [possiblelayouts]: https://github.com/Shiigu/RogueCustoms/wiki/PossibleLayouts
 [tilesetinfos]: https://github.com/Shiigu/RogueCustoms/wiki/TilesetInfos
 [factioninfos]: https://github.com/Shiigu/RogueCustoms/wiki/FactionInfos
+[elementinfos]: https://github.com/Shiigu/RogueCustoms/wiki/ElementInfos
+[statinfos]: https://github.com/Shiigu/RogueCustoms/wiki/StatInfos
 [characters]: https://github.com/Shiigu/RogueCustoms/wiki/Characters
 [items]: https://github.com/Shiigu/RogueCustoms/wiki/Items
 [traps]: https://github.com/Shiigu/RogueCustoms/wiki/Traps
@@ -85,7 +99,8 @@
 [stealitem]: https://github.com/Shiigu/RogueCustoms/wiki/StealItem
 [replaceconsolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ReplaceConsoleRepresentation
 [resetconsolerepresentation]: https://github.com/Shiigu/RogueCustoms/wiki/ResetConsoleRepresentation
-[equip]: https://github.com/Shiigu/RogueCustoms/wiki/Equip
+[learnscript]: https://github.com/Shiigu/RogueCustoms/wiki/LearnScript
+[forgetscript]: https://github.com/Shiigu/RogueCustoms/wiki/ForgetScript
 [remove]: https://github.com/Shiigu/RogueCustoms/wiki/Remove
 [printtext]: https://github.com/Shiigu/RogueCustoms/wiki/PrintText
 [messagebox]: https://github.com/Shiigu/RogueCustoms/wiki/MessageBox
@@ -110,4 +125,6 @@
 [generatestairs]: https://github.com/Shiigu/RogueCustoms/wiki/GenerateStairs
 [checkcondition]: https://github.com/Shiigu/RogueCustoms/wiki/CheckCondition
 [setflag]: https://github.com/Shiigu/RogueCustoms/wiki/SetFlag
+[callscript]: https://github.com/Shiigu/RogueCustoms/wiki/CallScript
+[functions]: https://github.com/Shiigu/RogueCustoms/wiki/Functions
 [glossary]: https://github.com/Shiigu/RogueCustoms/wiki/Glossary

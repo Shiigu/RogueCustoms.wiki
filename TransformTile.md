@@ -15,4 +15,4 @@
 
 The target Tile will be changed to the specified `TileType`.
 
-Returns `true` (Success) if the Tile was converted. Returns `false` (Failure) if it misses, the Tile was occupied, adjacent to an Empty tile, or would make part of the Dungeon inaccessible.
+Returns `true` (Success) if the Tile was converted. Returns `false` (Failure) if it misses, the Tile was occupied, adjacent to an Empty tile, it's of a Type where `CanBeTransformed` is set to `false`, or would make part of the Dungeon inaccessible.

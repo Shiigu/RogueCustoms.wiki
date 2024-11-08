@@ -13,6 +13,7 @@ For example, if `Player` uses an item called `Scroll of Destruction` on an `Enem
 - `Target`: Enemy
 
 Regardless of the name of the Action field, it has the following fields:
+- `Id`: The Action's identifier. No two Actions on the same Entity should have the same Id. Used internally.
 - `Name`: If it's part of an `OnAttackActions`, it is used to display the Action's name in the Console Client's Action screen. Used internally otherwise.
 - `TargetTypes`: Indicates who can be targeted by the action. Currently supports `self` (the Character that calls the action), `Ally`, `Neutral` or `Enemy` (self-explanatory). It's an array, so it can target multiple types of Characters.
 - `UseCondition`: Indicates the condition that will be checked before attempting to use the action. The Action can only be used if this returns `true`. An empty `UseCondition` means it can always be used. To know how it works, go [Here][effectConditions].

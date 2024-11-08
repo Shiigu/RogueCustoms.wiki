@@ -13,6 +13,6 @@
 
 **Result**:
 
-A Trap of type `Id` will be placed on the target Tile
+A Trap of type `Id` will be placed on the target Tile.
 
-Returns `true` (Success) if the Trap was placed. Returns `false` (Failure) if it misses, the Tile already has a Trap or the Tile isn't walkable.
+Returns `true` (Success) if the Trap was placed. Returns `false` (Failure) if it misses, the Tile already has a Trap or the Tile Type's `AcceptsItem` field is set to `false`.

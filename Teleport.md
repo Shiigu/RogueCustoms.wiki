@@ -16,3 +16,5 @@
 `Target` will be teleported to an empty Floor tile somewhere in the Floor, if it succeeds. It may fail, either because the `Accuracy` check failed, or because `Target` was in a Hallway tile.
 
 Returns `true` (Success) if `Target` was teleported. Returns `false` (Failure) otherwise, or if `Target` is not a Character.
+
+**WARNING: This can teleport you to a Room with locked doors and with no way out of it.**
