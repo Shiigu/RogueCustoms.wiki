@@ -24,7 +24,9 @@ Regardless of the name of the Action field, it has the following fields:
 - `MaximumUses`: The maximum amount of uses until the Action becomes permanently unusable. If 0, the Action can be used as many times as possible.
 - `MPCost`: The minimum `MP` the Character must have to be able to perform the Action. If `MPCost` is higher than 0, a Character whose `UsesMP` is `false` will NEVER be able to perform the Action.
 - `FinishesTurnWhenUsed`: If `true`, the Character's turn will be finished when they perform this Action. Several types of Actions have this value fixed to `true` in the Dungeon Editor.
+- `School`: Contains the `Id` of the Action School, AKA category, this Action belongs to. Action Schools are explained [Here][actionschoolinfos]
 - `Effect`: Represents the first function that will be called when the Action is executed. Effects are explained [Here][effects].
 
 [effects]: https://github.com/Shiigu/RogueCustoms/wiki/Effect
 [effectConditions]: https://github.com/Shiigu/RogueCustoms/wiki/Effect-Parameters#boolean-expression
+[actionschoolinfos]: https://github.com/Shiigu/RogueCustoms/wiki/ActionSchoolInfos

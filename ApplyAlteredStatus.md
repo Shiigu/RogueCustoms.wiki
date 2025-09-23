@@ -11,6 +11,7 @@
 - `BypassesAccuracyCheck`: If `false`, the Action's final Accuracy will be calculated as Accuracy * (`Source`'s Accuracy - `Target`'s Evasion) / 100. If `true`, the final Accuracy will be the same value as in `Accuracy`.
 - `Power`: Sets the Altered Status's `Power` value.
 - `TurnLength`: The amount of turns the Altered Status will last. If lower than 0, it will last forever until Cleansed.
+- `AnnounceStatusRefresh`:  If `false` and the Altered Status has `CanStack` at `false` and `CanOverwrite` at `true`, the Altered Status overwriting won't be printed in the Message Log.
 
 **Optional Parameters**: None
 

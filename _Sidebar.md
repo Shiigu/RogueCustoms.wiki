@@ -16,7 +16,15 @@
   * [Tilesets][tilesetinfos]
   * [Factions][factioninfos]
   * [Attack Elements][elementinfos]
+  * [Action Schools][actionschoolinfos]
   * [Stats][statinfos]
+  * [Loot Tables][loottableinfos]
+  * [Currency][currencyinfo]
+  * [Affixes][affixinfos]
+  * [NPC Modifiers][npcmodifierinfos]
+  * [Quality Levels][qualitylevelinfos]
+  * [Item Slots][itemslotinfos]
+  * [Item Types][itemtypeinfos]
   * Entities
     * [Characters][characters]
     * [Items][items]
@@ -27,40 +35,70 @@
     * [Effects][effects]
     * [Effect Parameters][effectparameters]
     * Available Functions for Effects
+      * Control Blocks
+        * [For][for]
+        * [While][while]
+      * User Prompts
+        * [OpenBuyPrompt][openbuyprompt]
+        * [OpenSellPrompt][opensellprompt]
+        * [SelectAction][selectaction]
+        * [SelectItem][selectitem]
+        * [SelectOfferedItem][selectoffereditem]
+        * [SelectOption][selectoption]
+        * [SelectYesNo][selectyesno]
       * Meant for Attacks
         * [DealDamage][dealdamage]
         * [BurnMP][burnmp]
         * [RemoveHunger][removehunger]
         * [StealItem][stealitem]
       * Meant for Characters
-        * [ReplaceConsoleRepresentation][replaceconsolerepresentation]
-        * [ResetConsoleRepresentation][resetconsolerepresentation]
-        * [LearnScript][learnscript]
-        * [ForgetScript][forgetscript]
-      * Meant for Items
-        * [Remove][remove]
-      * Meant for Anyone
-        * [PrintText][printtext]
-        * [MessageBox][messagebox]
-        * [HealDamage][healdamage]
-        * [ReplenishMP][replenishmp]
-        * [ReplenishHunger][replenishhunger]
-        * [GiveExperience][giveexperience]
-        * [GiveItem][giveitem]
         * [ApplyAlteredStatus][applyalteredstatus]
         * [ApplyStatAlteration][applystatalteration]
+        * [ChangeCooldown][changecooldown]
+        * [ChangeExperiencePayoutFormula][changeexperiencepayoutformula]
+        * [ChangeSightRange][changesightrange]
+        * [ChangeUses][changeuses]
         * [CleanseAlteredStatus][cleansealteredstatus]
         * [CleanseStatAlteration][cleansestatalteration]
         * [CleanseAllAlteredStatuses][cleanseallalteredstatuses]
         * [CleanseStatAlterations][cleansestatalterations]
+        * [ClearInventory][clearinventory]
+        * [EndTurn][endturn]
+        * [FollowWaypoint][followwaypoint]
         * [ForceSkipTurn][forceskipturn]
+        * [ForgetScript][forgetscript]
+        * [GenerateInventoryFromLootTable][generateinventoryfromloottable]
+        * [GiveCurrency][givecurrency]
+        * [GiveExperience][giveexperience]
+        * [GiveItem][giveitem]
+        * [HealDamage][healdamage]
+        * [LearnScript][learnscript]
+        * [ReplaceConsoleRepresentation][replaceconsolerepresentation]
+        * [ReplenishMP][replenishmp]
+        * [ReplenishHunger][replenishhunger]
+        * [ResetConsoleRepresentation][resetconsolerepresentation]
+        * [Reveal][reveal]
+        * [StealCurrency][stealcurrency]
+        * [StealItem][stealitem]
+        * [StopFollowingWaypoint][stopfollowingwaypoint]
+        * [SwitchTargetCharacter][switchtargetcharacter]
+        * [Teleport][teleport]
+        * [ToggleVisibility][togglevisibility]
+      * Meant for Items
+        * [Identify][identify]
+        * [IdentifyAllItems][identifyallitems]
+      * Meant for Tiles
+        * [GenerateStairs][generatestairs]
         * [PlaceTrap][placetrap]
         * [ReviveNPC][revivenpc]
         * [SpawnNPC][spawnnpc]
-        * [Teleport][teleport]
-        * [ToggleVisibility][togglevisibility]
+        * [SwitchTargetTile][switchtargettile]
         * [TransformTile][transformtile]
-        * [GenerateStairs][generatestairs]
+      * Meant for Anyone
+        * [PrintText][printtext]
+        * [MessageBox][messagebox]
+        * [Remove][remove]
+        * [ResetTarget][resettarget]
         * [CheckCondition][checkcondition]
         * [SetFlag][setflag]
         * [CallScript][callscript]
@@ -84,7 +122,15 @@
 [tilesetinfos]: https://github.com/Shiigu/RogueCustoms/wiki/TilesetInfos
 [factioninfos]: https://github.com/Shiigu/RogueCustoms/wiki/FactionInfos
 [elementinfos]: https://github.com/Shiigu/RogueCustoms/wiki/ElementInfos
+[actionschoolinfos]: https://github.com/Shiigu/RogueCustoms/wiki/ActionSchoolInfos
 [statinfos]: https://github.com/Shiigu/RogueCustoms/wiki/StatInfos
+[loottableinfos]: https://github.com/Shiigu/RogueCustoms/wiki/LootTableInfos
+[currencyinfo]: https://github.com/Shiigu/RogueCustoms/wiki/CurrencyInfo
+[affixinfos]: https://github.com/Shiigu/RogueCustoms/wiki/AffixInfos
+[npcmodifierinfos]: https://github.com/Shiigu/RogueCustoms/wiki/NPCModifierInfos
+[qualitylevelinfos]: https://github.com/Shiigu/RogueCustoms/wiki/QualityLevelInfos
+[itemslotinfos]: https://github.com/Shiigu/RogueCustoms/wiki/ItemSlotInfos
+[itemtypeinfos]: https://github.com/Shiigu/RogueCustoms/wiki/ItemTypeInfos
 [characters]: https://github.com/Shiigu/RogueCustoms/wiki/Characters
 [items]: https://github.com/Shiigu/RogueCustoms/wiki/Items
 [traps]: https://github.com/Shiigu/RogueCustoms/wiki/Traps
@@ -126,5 +172,31 @@
 [checkcondition]: https://github.com/Shiigu/RogueCustoms/wiki/CheckCondition
 [setflag]: https://github.com/Shiigu/RogueCustoms/wiki/SetFlag
 [callscript]: https://github.com/Shiigu/RogueCustoms/wiki/CallScript
+[for]: https://github.com/Shiigu/RogueCustoms/wiki/For
+[while]: https://github.com/Shiigu/RogueCustoms/wiki/While
+[changecooldown]: https://github.com/Shiigu/RogueCustoms/wiki/ChangeCooldown
+[changeexperiencepayoutformula]: https://github.com/Shiigu/RogueCustoms/wiki/ChangeExperiencePayoutFormula
+[changesightrange]: https://github.com/Shiigu/RogueCustoms/wiki/ChangeSightRange
+[changeuses]: https://github.com/Shiigu/RogueCustoms/wiki/ChangeUses
+[clearinventory]: https://github.com/Shiigu/RogueCustoms/wiki/ClearInventory
+[endturn]: https://github.com/Shiigu/RogueCustoms/wiki/EndTurn
+[followwaypoint]: https://github.com/Shiigu/RogueCustoms/wiki/FollowWaypoint
+[generateinventoryfromloottable]: https://github.com/Shiigu/RogueCustoms/wiki/GenerateInventoryFromLootTable
+[givecurrency]: https://github.com/Shiigu/RogueCustoms/wiki/GiveCurrency
+[identify]: https://github.com/Shiigu/RogueCustoms/wiki/Identify
+[identifyallitems]: https://github.com/Shiigu/RogueCustoms/wiki/IdentifyAllItems
+[openbuyprompt]: https://github.com/Shiigu/RogueCustoms/wiki/OpenBuyPrompt
+[opensellprompt]: https://github.com/Shiigu/RogueCustoms/wiki/OpenSellPrompt
+[resettarget]: https://github.com/Shiigu/RogueCustoms/wiki/ResetTarget
+[reveal]: https://github.com/Shiigu/RogueCustoms/wiki/Reveal
+[selectaction]: https://github.com/Shiigu/RogueCustoms/wiki/SelectAction
+[selectitem]: https://github.com/Shiigu/RogueCustoms/wiki/SelectItem
+[selectoffereditem]: https://github.com/Shiigu/RogueCustoms/wiki/SelectOfferedItem
+[selectoption]: https://github.com/Shiigu/RogueCustoms/wiki/SelectOption
+[selectyesno]: https://github.com/Shiigu/RogueCustoms/wiki/SelectYesNo
+[stealcurrency]: https://github.com/Shiigu/RogueCustoms/wiki/StealCurrency
+[stopfollowingwaypoint]: https://github.com/Shiigu/RogueCustoms/wiki/StopFollowingWaypoint
+[switchtargetcharacter]: https://github.com/Shiigu/RogueCustoms/wiki/SwitchTargetCharacter
+[switchtargettile]: https://github.com/Shiigu/RogueCustoms/wiki/SwitchTargetTile
 [functions]: https://github.com/Shiigu/RogueCustoms/wiki/Functions
 [glossary]: https://github.com/Shiigu/RogueCustoms/wiki/Glossary

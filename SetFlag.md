@@ -16,3 +16,5 @@ If the Flag already exists, only its `Value` will be updated
 **Result**:
 
 Always returns `true`.
+
+**NOTE:** This throws an error if the Flag is currently being used as a `For` counter!

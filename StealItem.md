@@ -5,9 +5,9 @@
 `Source` attempts to take an item from `Target`'s inventory and add it to their own.
 
 **Required Parameters**:
+- `Target`: The one who may get an item stolen. Normally the same object as in `Target`.
 - `Accuracy`: The odds (0 to 100) for `Target` to get an item stolen. It multiplies User's Accuracy if it's a Character.
 - `BypassesAccuracyCheck`: If `false`, the Action's final Accuracy will be calculated as Accuracy * (`Source`'s Accuracy - `Target`'s Evasion) / 100. If `true`, the final Accuracy will be the same value as in `Accuracy`.
-- `Target`: The one who may get an item stolen. Normally the same object as in `Target`.
 - `CanStealEquippables`: If `true`, this Effect will work on items that are `Weapon` or `Armor`. If `false`, they will be ignored.
 - `CanStealConsumables`: If `true`, this Effect will work on items that are `Consumable`. If `false`, they will be ignored.
 

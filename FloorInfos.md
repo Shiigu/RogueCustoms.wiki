@@ -5,8 +5,8 @@ This contains all the information used to procedurally generate a floor. This fi
 Its fields are:
 - `MinFloorLevel`: The lowest Floor level in which this configuration applies.
 - `MaxFloorLevel`: The highest Floor level in which this configuration applies. Both `MinFloorLevel` and `MaxFloorLevel` can be the same (meaning the Configuration only lasts for a single Floor), but `MaxFloorLevel` cannot be lower than `MinFloorLevel`. At least every Floor Level in the Dungeon must be part of a Floor Type.
-- `Width`: The Floor's Width in tiles. The packaged console application can show up to 64x32 tiles at the same time, but it supports more.
-- `Height`: The Floor's Height in tiles. The packaged console application can show up to 64x32 tiles at the same time, but it supports more.
+- `Width`: The Floor's Width in tiles. The packaged application can show up to 64x32 tiles at the same time, but it supports less or more.
+- `Height`: The Floor's Height in tiles. The packaged application can show up to 64x32 tiles at the same time, but it supports less or more.
 - `TileSetId`: The Id of the TileSet that will be used to display the Floor's visuals in-game. More information on how to compose them is present at [TilesetInfos][tilesetinfos].
 - `GenerateStairsOnStart`: If `true`, the stairs will be present on the Floor as soon as it's generated. Otherwise, you must set something or someone to `GenerateStairs` in some Action for the Stairs to spawn (otherwise you softlock).
 - `PossibleMonsters`: The list of `NPC`s, both allied and enemy, that can be spawned in the current floor. More information on how to compose them is present at [PossibleMonsters][possiblemonsters].

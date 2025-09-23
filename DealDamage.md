@@ -2,7 +2,7 @@
 
 **Description**:
 
-`Source` deals damage to someone else using `This`. Can be a Critical Hit.
+`Source` deals damage to `Target` using `This`. Can be a Critical Hit.
 
 **Required Parameters**:
 - `Attack`: A formula of the Attack Power used to deal damage. It's an integer (non-integer values will be truncated).

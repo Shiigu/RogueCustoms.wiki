@@ -14,6 +14,7 @@
 - `TurnLength`: The amount of turns the Stat Alteration will last. If lower than 0, it will last forever until Cleansed.
 - `CanBeStacked`: If `true`, multiple copies of the same Stat Alteration can be present.
 - `DisplayOnLog`: If `true`, the player will be informed, through the Message Log, that the stat has been altered. Setting it on `false` can be useful for some permanent "On Equip" effects to avoid redundant prints.
+- `CanOverwrite`:  If `true` and `Target` has another Stat Alteration with the same Id, the existing Stat Alteration will be overwritten. If `false` and `Target` has another Stat Alteration with the same Id, the action will fail entirely.
 
 **Optional Parameters**: None
 
