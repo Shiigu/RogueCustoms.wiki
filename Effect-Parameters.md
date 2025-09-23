@@ -33,7 +33,7 @@ There are two possible formulas:
 - Expression: Rogue Customs uses a wide assortment of Functions to calculate expressions. You can find more information [here][functions].
 
 For either case, formulas can include dynamic parameters, which are obtained directly from the objects involved in the current Effect Call:
-- `{this.[FIELD]}`, `{source.[FIELD]}` and `{target.[FIELD]}` can return fields from any of the objects the Action is tied to:
+- `{this.[FIELD]}`, `{source.[FIELD]}`, `{target.[FIELD]}`, `{originalTarget.[FIELD]}` and `{player.[FIELD]}` can return fields from any of the objects the Action is tied to:
     - For any Entity:
         - `{[ENTITY].Id}`: Returns the Entity's unique internal Id. Every individual entity has a different Id, so this should be reserved to use for Flags whose value is unique to every individual Entity, even compared to others of the same Class.
         - `{[ENTITY].ClassId}`: Returns the Entity's Class Id. Useful for Actions that can only be used or cannot be used against certain enemies (for example, an otherwise-powerful item not being usable against a boss).
@@ -58,6 +58,7 @@ For either case, formulas can include dynamic parameters, which are obtained dir
         - `{[CHARACTER].Stat:StatId}`: Returns the Character's current value for the Stat whose Id is `StatId`. It's the only way to access Custom Stats, but can be used for all the aforementioned stats as well.
         - `{[CHARACTER].MaxStat:StatId}`: Returns the Character's maximum value for the Stat whose Id is `StatId`. It's the only way to access Custom Stats, but can be used for all the aforementioned stats as well. If the Stat does not have a maximum value, it will return the current value.
         - `{[CHARACTER].ExperiencePayout}`: Returns the Character's Experience Payout (after formula calculation).
+        - `{[CHARACTER].CurrencyCarried}`: Returns how much Currency the Character is carrying.
     - For Items and Traps:
         - `{[ITEM].Owner}`: Returns the Name of the Item's current owner. Can be used to obtain the name of who's currently using an Item they have in the inventory, for example.
         - `{[ITEM].Power}`: Returns the Item's Power.
@@ -78,7 +79,7 @@ It represents a TRUE/FALSE value. It shows up as a CheckBox in the Dungeon Edito
 
 ## Character
 
-It represents a single IBM437 character. It shows up as a combination of a Label and a Button (that opens a Character Map-esque form to pick a Character) in the Dungeon Editor.
+It represents a single Extended ASCII character. It shows up as a combination of a Label and a Button (that opens a Character Map-esque form to pick a Character) in the Dungeon Editor.
 
 ## Color
 
@@ -93,10 +94,14 @@ There are four special values a Text parameter can have:
  - `{this}`: The game replaces it with the name of the object that takes the role of `This` in this function call.
  - `{source}`: The game replaces it with the name of the object that takes the role of `Source` in this function call.
  - `{target}`: The game replaces it with the name of the object that takes the role of `Target` in this function call.
+ - `{originalTarget}`: The game replaces it with the name of the object that takes the role of `OriginalTarget` in this function call.
+ - `{player}`: The game replaces it with the name of the Player in this function call.
 
-## Altered Status
+## Objects
 
-It shows up as a ComboBox in the Dungeon Editor, and contains a list with the Ids of all Altered Statuses programmed in the Dungeon. If the currently-edited Action belongs to an Altered Status, its own Id will be absent from the list (to avoid infinite loops).
+It shows up as a ComboBox in the Dungeon Editor, and contains a list with the Ids of all the objects of this type (Tile Types, Elements, NPCs, Altered Statuses, Items, Scripts, Loot Tables...) programmed in the Dungeon.
+
+Exclusive to Altered Statuses, if the currently-edited Action belongs to an Altered Status, its own Id will be absent from the list (to avoid infinite loops).
 
 ## Number
 
@@ -114,5 +119,10 @@ Rogue Customs uses the MathEval library to evaluate boolean expressions. You can
 
 Exclusive to the Create or Update Flag function. It looks and works like the Text field, but values that look like LocaleEntry keys won't be localized, and kept as-is.
 
+## Table
+
+Table parameters are the only ones that can have multiple copies of itself in a function call. Every row in the Table is stored in a `Cell1|Cell2|...|CellN|` format. It shows up as a DataGridView in the Dungeon Editor.
+
 [D20Tek]: https://dev.azure.com/d20Tek/Libraries/_git/dicenotation?path=/docs/DiceNotationExamples.md&_a=preview
+[MathEval]: https://github.com/matheval/expression-evaluator-c-sharp?tab=readme-ov-file
 [functions]: https://github.com/Shiigu/RogueCustoms/wiki/Functions
