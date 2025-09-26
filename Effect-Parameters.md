@@ -2,7 +2,6 @@ Each function (here called `Effect`) has a group of parameters of various types.
 
 Depending on their importance to the effect, parameters can be:
  - Required: These are marked with an `*` in the Dungeon Editor. The Effect cannot work without a value on them.
- - Part of a required group: These are marked with an `^` in the Dungeon Editor. Individually, these parameters are optional, but at least ONE of the parameters marked with an `^` needs a value for the Effect to work.
  - Optional: These don't have any markings in the Dungeon Editor. The Effect can work even if they don't have a value.
 
 # Parameter Types
@@ -66,6 +65,14 @@ For either case, formulas can include dynamic parameters, which are obtained dir
         - `{[ALTERED STATUS].TurnLength}`: Returns how many turns the Altered Status lasts.
         - `{[ALTERED STATUS].Power}`: Returns the Altered Status's Power.
 - Flags are accessed with the expression `[FlagName]`. FlagName can include any of the prior elements, so something like `[Trait{this.Id}]` will give you a Flag that is different for every single Entity (e.g. `[Trait1]`, `[Trait3]`...). Flags can be of any type. It's important to have previously Created the Flag with the Create or Update Flag function first, or it will throw an error. 
+
+***
+
+**WARNING**: While Rogue Customs implements short-circuiting boolean expressions, you must be wary when trying to evaluate if a Flag exists before checking its value, because the parser will throw an error.
+
+For example, if wanting to evaluate the condition `FlagExists(FlagName) && [FlagName] == "Value"` will make the Dungeon crash if `[FlagName]` does not exist. In this case, _first_ check if `FlagExists(FlagName)` and, if that's true, _then_ check for `[FlagName] == "Value"`, in two separate action calls.
+
+***
 
 For example, assuming a Character `Source` has an `Attack` stat of 3, an expression of `({source.Attack} * 2)d6` will be converted into `6d6`.
 
