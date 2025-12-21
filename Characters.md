@@ -16,12 +16,15 @@ Its fields are:
     - `StatId`: The Id of the Stat in question.
     - `Base`: Its value at Level 1. Whether it accepts decimal places or not depends on the Stat type.
     - `IncreasePerLevel`: How much it increases per level-up. Always accepts decimal places although, for `Integer` stats, it will only make a difference once it jumps to the next integer.
+    - `Minimum`: The Stat's current value cannot drop below this amount.
+    - `Maximum`: The Stat's current value cannot rise above this amount.
 - `BaseSightRange`: Indicates the Character's FOV. Can be `FullMap` (indicating they know the entire map from the start), `FullRoom` (indicating they can see the whole room they are in, or only the nearby tiles if in a Hallway) or an integer indicating how far they can see (this is lower in a Hallway). For Players, it also indicates how much of a map is shown in screen.
 - `InventorySize`: Indicates how many items the Character can carry (not counting equipped ones).
-- `AvailableSlots`: Indicates the Ids of all the Slots the Character can Equip items on. Item Slots are explained [Here][itemslots].
+- `AvailableSlots`: Indicates the Ids of all the Slots the Character can Equip items on. Item Slots are explained [Here][itemslotinfos].
 - `InitialEquipment`: Indicates the Ids of all the Items the Character starts equipped with.
 - `StartingInventory`: Indicates the Ids of all the Items (either Consumables or Equippable) the Character starts with. Can be empty, and cannot be larger than `InventorySize`. To have more than one of each Item, you have to include them more than once.
 - `CanGainExperience`: Indicates if the Character is a valid recipient of the `GainExperience` action.
+- `Learnset`: Indicates the Id of the `Learnset` the Character will learn and forget `Scripts` from when leveling up. Learnsets are explained [Here][learnsetinfos].
 - `DefaultOnAttack`: Indicates a single Action that can be performed if there are no `OnAttack` actions provided by Equipment or Inventory. Depending on the Functions that get called, `OnAttack` can trigger a target's `OnAttacked` Actions. Actions are explained [Here][actionsandeffects].
 - `OnAttack`: Indicates a set of actions that can be performed when targeting, regardless of the owned items. Depending on the Functions that get called, `OnAttack` can trigger a target's `OnAttacked` Actions. Actions are explained [Here][actionsandeffects].
 - `OnAttacked`: Indicates an Action that can be autonomously performed when attacked, regardless of the equipped items. Actions are explained [Here][actionsandeffects].
@@ -72,3 +75,5 @@ There are also two dynamically calculated stats in a Character:
 [stats]: https://github.com/Shiigu/RogueCustoms/wiki/Stats
 [loottableinfos]: https://github.com/Shiigu/RogueCustoms/wiki/LootTableInfos
 [npcmodifierinfos]: https://github.com/Shiigu/RogueCustoms/wiki/NPCModifierInfos
+[itemslotinfos]: https://github.com/Shiigu/RogueCustoms/wiki/ItemSlotInfos
+[learnsetinfos]: https://github.com/Shiigu/RogueCustoms/wiki/LearnsetInfos

@@ -16,6 +16,7 @@
 - `Element`: Indicates the `Element` used by the Action to deal damage. Elements are explaned [here][elementsinfos].
 - `BypassesResistances`: If `true`, the Damage dealt will not be reduced by the percentage indicated by the `Element`'s Resistance Stat, if it has any. It also means that the `Element`'s `ExcessResistanceCausesHealDamage` field will always be ignored.
 - `BypassesElementEffect`: If `true`, the `Element`'s `OnAfterAttack` will not be called at the end of this Action.
+- `InformOfFailure`: If `false`, there won't be a logged message or a sound played when the attack misses, or if it hits but `(Attack - Defense) * Resistance <= 0`.
 
 **Optional Parameters**: None
 

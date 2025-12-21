@@ -28,5 +28,6 @@ Functions and parameters are case-insensitive. Calling `Rng(1,3)`, `RNG(1,3)` an
 - `RollAnAction(EntityName)`: Returns a random `SelectionId` of an `OnAttack` action belonging to `EntityName`, that does not originate from an unequippable Item. `EntityName` must be one of `This`, `Source`, `Target`, `OriginalTarget` or `Player`.
 - `HasAWaypoint(EntityName)`: Returns `true` if `EntityName` is pursuing a Waypoint. `EntityName` must be one of `This`, `Source`, `Target`, `OriginalTarget` or `Player`.
 - `IsOnWaypoint(EntityName, WaypointId)`: Returns `true` if `EntityName` is standing on a Tile that is a Waypoint with Id `WaypointId`. `EntityName` must be one of `This`, `Source`, `Target`, `OriginalTarget` or `Player`.
+- `IsHardcoreMode()`: Returns `true` if Hardcore Mode is enabled.
 
 [actionsandeffects]: https://github.com/Shiigu/RogueCustoms/wiki/Actions-and-Effects

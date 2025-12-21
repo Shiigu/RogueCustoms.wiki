@@ -10,6 +10,7 @@
 - `InheritsSpawnerColour`: If `true`, the spawned NPC's `ConsoleRepresentation` will have the same `ForegroundColor` as the Character that spawned them. Console Representations are explained [Here][consolerepresentation].
 - `Accuracy`: The odds (0 to 100) for `Source` to spawn an NPC. It multiplies User's Accuracy if it's a Character.
 - `BypassesAccuracyCheck`: If `false`, the Action's final Accuracy will be calculated as Accuracy * (`Source`'s Accuracy - `Target`'s Evasion) / 100. If `true`, the final Accuracy will be the same value as in `Accuracy`.
+- `CustomName`: The name the spawned NPC will have.
 
 **Optional Parameters**: None
 

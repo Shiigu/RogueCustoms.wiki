@@ -5,7 +5,8 @@
 `Source` attempts to modify one of `Target`'s Stats.
 
 **Required Parameters**:
-- `Id`: The Stat Alteration's identifier. It's used to inform of the alteration's presence in the Player Info screen, or to notify in the Message Log when it expires.
+- `Id`: The Stat Alteration's identifier. Two Stat Alterations are considered the same if their `Id`s are the same.
+- `Name`: The Stat Alteration's display name. It's used to inform of the alteration's presence in the Player Info screen, or to notify in the Message Log when it expires.
 - `Target`: Who is going to recieve the Stat Alteration. Normally the same object as in `Target`.
 - `Stat`: The name of the Stat that is going to be altered (Max HP, Attack, Defense, Movement or HP Regeneration). The name is just as with the dynamic parameters (case-insensitive and without spaces).
 - `Accuracy`: The odds (0 to 100) for the Stat Alteration to be applied. It multiplies User's Accuracy if it's a Character.

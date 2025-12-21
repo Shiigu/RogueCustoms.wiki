@@ -1,4 +1,4 @@
-# forgetScript
+# ForgetScript
 
 **Description**:
 
@@ -15,5 +15,7 @@
 **Result**:
 
 Returns `true` (Success) if `Target` forgets the Script. Returns `false` (Failure) if `Target` didn't already know the `ScriptId` Script.
+
+This ignores `Script`s that have been learned via a `Learnset`.
 
 Throws an error if there's no Script of this Id, or if `Target` is not a Character.

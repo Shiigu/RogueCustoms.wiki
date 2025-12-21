@@ -8,7 +8,9 @@ Its fields are:
 - `Description`: Indicates the Item's description in the Console Client's Inventory Screen. Can be used to explain what it does. Can be the name of a Key in the `Locales` Key-Pair section.
 - `ConsoleRepresentation`: Indicates how it will be shown in the Console Client. Console Representations are explained [Here][consolerepresentation].
 - `ItemType`: Indicates the corresponding Type of the item, applying for situations such as Identification or Slots to occupy.
+- `RequiredPlayerLevel`: Indicates the minimum `Level` the Player needs to either equip the Item, or to make use of its effects (if it's not Equippable).
 - `CanDrop`: If `false`, the Item will never be rolled from `RollAnItem` or a `Loot Table` drop.
+- `CanBeUnequipped`: If `false`, the Item will never be removable from a Character's Equipment.
 - `StartsVisible`: If `false`, the Item will be invisible until an action involving them is performed.
 - `Power`: Indicates the Item's "strength". Can be used as a parameter in an action, and can be written using Dungeons & Dragon's Dice Notation, or in an `[X;Y]` interval. Whether this affects Damage, Mitigation or Use Power depends on the `ItemType`.
 - `StatModifiers`: It's a list of Key-Value pairs, where the Key is a `Character`'s Stat and the `Value` is how much it gets modified. If the `ItemType` is Equippable, the `Character`'s respective Stats will be modified when it's Equipped. If `ItemType` is **NOT** Equippable, it will apply as long as the `Item` is in the Inventory. These effects are passive, and cannot be removed by a `CleanseStatAlteration` or `CleanseStatAlterations` Effect. Stats are explaned [here][statinfos].

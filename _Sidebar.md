@@ -25,6 +25,8 @@
   * [Quality Levels][qualitylevelinfos]
   * [Item Slots][itemslotinfos]
   * [Item Types][itemtypeinfos]
+  * [Learnsets][learnsetinfos]
+  * [Quests][questinfos]
   * Entities
     * [Characters][characters]
     * [Items][items]
@@ -41,6 +43,7 @@
       * User Prompts
         * [OpenBuyPrompt][openbuyprompt]
         * [OpenSellPrompt][opensellprompt]
+        * [OpenTextPrompt][opentextprompt]
         * [SelectAction][selectaction]
         * [SelectItem][selectitem]
         * [SelectOfferedItem][selectoffereditem]
@@ -53,9 +56,11 @@
         * [StealItem][stealitem]
       * Meant for Characters
         * [ApplyAlteredStatus][applyalteredstatus]
+        * [ApplyPermanentStatAlteration][applypermanentstatalteration]
         * [ApplyStatAlteration][applystatalteration]
         * [ChangeCooldown][changecooldown]
         * [ChangeExperiencePayoutFormula][changeexperiencepayoutformula]
+        * [ChangeLearnset][changelearnset]
         * [ChangeSightRange][changesightrange]
         * [ChangeUses][changeuses]
         * [CleanseAlteredStatus][cleansealteredstatus]
@@ -71,12 +76,15 @@
         * [GiveCurrency][givecurrency]
         * [GiveExperience][giveexperience]
         * [GiveItem][giveitem]
+        * [GiveQuest][givequest]
         * [HealDamage][healdamage]
         * [LearnScript][learnscript]
         * [ReplaceConsoleRepresentation][replaceconsolerepresentation]
         * [ReplenishMP][replenishmp]
         * [ReplenishHunger][replenishhunger]
+        * [Rename][rename]
         * [ResetConsoleRepresentation][resetconsolerepresentation]
+        * [ReturnToFloor1][returntofloor1]
         * [Reveal][reveal]
         * [StealCurrency][stealcurrency]
         * [StealItem][stealitem]
@@ -131,6 +139,8 @@
 [qualitylevelinfos]: https://github.com/Shiigu/RogueCustoms/wiki/QualityLevelInfos
 [itemslotinfos]: https://github.com/Shiigu/RogueCustoms/wiki/ItemSlotInfos
 [itemtypeinfos]: https://github.com/Shiigu/RogueCustoms/wiki/ItemTypeInfos
+[learnsetinfos]: https://github.com/Shiigu/RogueCustoms/wiki/LearnsetInfos
+[questinfos]: https://github.com/Shiigu/RogueCustoms/wiki/QuestInfos
 [characters]: https://github.com/Shiigu/RogueCustoms/wiki/Characters
 [items]: https://github.com/Shiigu/RogueCustoms/wiki/Items
 [traps]: https://github.com/Shiigu/RogueCustoms/wiki/Traps
@@ -198,5 +208,11 @@
 [stopfollowingwaypoint]: https://github.com/Shiigu/RogueCustoms/wiki/StopFollowingWaypoint
 [switchtargetcharacter]: https://github.com/Shiigu/RogueCustoms/wiki/SwitchTargetCharacter
 [switchtargettile]: https://github.com/Shiigu/RogueCustoms/wiki/SwitchTargetTile
+[applypermanentstatalteration]: https://github.com/Shiigu/RogueCustoms/wiki/ApplyPermanentStatAlteration
+[changelearnset]: https://github.com/Shiigu/RogueCustoms/wiki/ChangeLearnset
+[givequest]: https://github.com/Shiigu/RogueCustoms/wiki/GiveQuest
+[opentextprompt]: https://github.com/Shiigu/RogueCustoms/wiki/OpenTextPrompt
+[rename]: https://github.com/Shiigu/RogueCustoms/wiki/Rename
+[returntofloor1]: https://github.com/Shiigu/RogueCustoms/wiki/ReturnToFloor1
 [functions]: https://github.com/Shiigu/RogueCustoms/wiki/Functions
 [glossary]: https://github.com/Shiigu/RogueCustoms/wiki/Glossary
