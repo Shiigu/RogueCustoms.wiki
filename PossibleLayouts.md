@@ -24,10 +24,10 @@ Its fields are:
     - ` `: Exclusive for slots where there are no Rooms to connect. Indicates nothing will be present here. Cannot be changed.
 
 The Dungeon Editor has four Room Disposition Templates that can be used to easily add algorithms to the Floor Group:
-    1. **Standard**: Every Room and Connection will be random.
-    2. **OuterDummyRing**: There will be "rings" in the Disposition. From the outer one to the inner one, they will be alternating between a ring of Guaranteed non-Dummy Rooms and a ring of Guaranteed Dummy Rooms. All Connections are Random.
-    3. **InnerDummyRing**: There will be "rings" in the Disposition. From the outer one to the inner one, they will be alternating between a ring of Guaranteed Dummy Rooms and a ring of Guaranteed non-Dummy Rooms. All Connections are Random.
-    4. **OneBigRoom**: Generates a single guaranteed non-Dummy Room.
+1. **Standard**: Every Room and Connection will be random.
+2. **OuterDummyRing**: There will be "rings" in the Disposition. From the outer one to the inner one, they will be alternating between a ring of Guaranteed non-Dummy Rooms and a ring of Guaranteed Dummy Rooms. All Connections are Random.
+3. **InnerDummyRing**: There will be "rings" in the Disposition. From the outer one to the inner one, they will be alternating between a ring of Guaranteed Dummy Rooms and a ring of Guaranteed non-Dummy Rooms. All Connections are Random.
+4. **OneBigRoom**: Generates a single guaranteed non-Dummy Room.
 
 **NOTE**: A Layout will be valid if it allows the game to generate a Room with a size of at least 5x5 in every row and column.
 
